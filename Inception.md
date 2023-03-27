@@ -1,6 +1,6 @@
 # Sprint Inception:
 
-### Reglas deel Equipo:
+### Reglas del Equipo:
 1. 
 2. 
 3. 
