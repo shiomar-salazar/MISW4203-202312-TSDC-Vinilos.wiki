@@ -9,5 +9,6 @@
 
 ### Reuniones Semanales
 | Semana | Día y Hora        | Evidencia |
+|--------|-------------------|-----------|
 | 1      | Martes 28-03-2023 | |
 | 2      | Lunes 10-04-2023  | |
