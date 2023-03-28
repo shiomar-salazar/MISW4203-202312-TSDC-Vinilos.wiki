@@ -2,6 +2,7 @@ Vinilos TSDC Equipo
 -------------
 ### [Inception](Inception)
 * [Backlog](backlog)
+* [Prototipo UX/UI](UX)
 
 -------------
 ### [Sprint 1](Sprint1)
