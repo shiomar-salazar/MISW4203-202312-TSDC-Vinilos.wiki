@@ -8,8 +8,9 @@
 5. 
 
 ### Metodología de trabajo
-Medio de Encuentro: Zoom
-Medio de Comunicación: Grupo de Slack
+
+* Medio de Encuentro: Zoom
+* Medio de Comunicación: Grupo de Slack
 
 ### Reuniones Semanales
 | Semana | Día y Hora                   | Evidencia |
