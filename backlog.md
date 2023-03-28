@@ -3,8 +3,8 @@
 ### HU01
 | ID          | HU01 |
 |-------------|------|
-| Nombre      | |
-| Descripción | |
+| Nombre      | Consultar catálogo de álbumes. |
+| Descripción | Como usuario visitante quiero navegar el catálogo de los álbumes para esoger los que me más me interesan. |
 | Puntos      | |
 
 | Tareas      | Detalle | Sprint a Realizarse |
@@ -18,8 +18,8 @@
 ### HU02
 | ID          | HU02 |
 |-------------|------|
-| Nombre      | |
-| Descripción | |
+| Nombre      | Consulta la información detallada de un álbum. |
+| Descripción | Como usuario visitante quiero ver el detalle de un álbum para ampliar la informacion sobre él.  |
 | Puntos      | |
 
 | Tareas      | Detalle | Sprint a Realizarse |
@@ -33,8 +33,8 @@
 ### HU03
 | ID          | HU03 |
 |-------------|------|
-| Nombre      | |
-| Descripción | |
+| Nombre      | Consultar el listado de artistas. |
+| Descripción | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan. |
 | Puntos      | |
 
 | Tareas      | Detalle | Sprint a Realizarse |
@@ -48,8 +48,8 @@
 ### HU04
 | ID          | HU04 |
 |-------------|------|
-| Nombre      | |
-| Descripción | |
+| Nombre      | Consultar la información detallada de un artista. |
+| Descripción | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él |
 | Puntos      | |
 
 | Tareas      | Detalle | Sprint a Realizarse |
@@ -63,8 +63,8 @@
 ### HU05
 | ID          | HU05 |
 |-------------|------|
-| Nombre      | |
-| Descripción | |
+| Nombre      | Consultar listado de coleccionistas. |
+| Descripción | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |
 | Puntos      | |
 
 | Tareas      | Detalle | Sprint a Realizarse |
@@ -78,8 +78,8 @@
 ### HU06
 | ID          | HU06 |
 |-------------|------|
-| Nombre      | |
-| Descripción | |
+| Nombre      | Consultar la información detallada de coleccionista. |
+| Descripción | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |
 | Puntos      | |
 
 | Tareas      | Detalle | Sprint a Realizarse |
@@ -93,8 +93,8 @@
 ### HU07
 | ID          | HU07 |
 |-------------|------|
-| Nombre      | |
-| Descripción | |
+| Nombre      | Crear álbum |
+| Descripción | Como coleccionista quiero agregar un álbum al listado. |
 | Puntos      | |
 
 | Tareas      | Detalle | Sprint a Realizarse |
@@ -108,8 +108,8 @@
 ### HU08
 | ID          | HU08 |
 |-------------|------|
-| Nombre      | |
-| Descripción | |
+| Nombre      | Asociar tracks con un álbum. |
+| Descripción | Como colleccionista quiero agregar tracks a un álbum para actualizar el catálogo. |
 | Puntos      | |
 
 | Tareas      | Detalle | Sprint a Realizarse |
