@@ -5,7 +5,7 @@
 |-------------|------|
 | Nombre      | Consultar catálogo de álbumes. |
 | Descripción | Como usuario visitante quiero navegar el catálogo de los álbumes para esoger los que me más me interesan. |
-| Puntos      | |
+| Puntos      | Haiber |
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
@@ -20,7 +20,7 @@
 |-------------|------|
 | Nombre      | Consulta la información detallada de un álbum. |
 | Descripción | Como usuario visitante quiero ver el detalle de un álbum para ampliar la informacion sobre él.  |
-| Puntos      | |
+| Puntos      | Haiber  |
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
@@ -35,7 +35,7 @@
 |-------------|------|
 | Nombre      | Consultar el listado de artistas. |
 | Descripción | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan. |
-| Puntos      | |
+| Puntos      | Jorge |
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
@@ -50,7 +50,7 @@
 |-------------|------|
 | Nombre      | Consultar la información detallada de un artista. |
 | Descripción | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él |
-| Puntos      | |
+| Puntos      | Jorge  |
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
@@ -65,7 +65,7 @@
 |-------------|------|
 | Nombre      | Consultar listado de coleccionistas. |
 | Descripción | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |
-| Puntos      | |
+| Puntos      | John |
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
@@ -80,7 +80,7 @@
 |-------------|------|
 | Nombre      | Consultar la información detallada de coleccionista. |
 | Descripción | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |
-| Puntos      | |
+| Puntos      | John  |
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
@@ -95,7 +95,7 @@
 |-------------|------|
 | Nombre      | Crear álbum |
 | Descripción | Como coleccionista quiero agregar un álbum al listado. |
-| Puntos      | |
+| Puntos      | Shiomar |
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
@@ -110,7 +110,7 @@
 |-------------|------|
 | Nombre      | Asociar tracks con un álbum. |
 | Descripción | Como colleccionista quiero agregar tracks a un álbum para actualizar el catálogo. |
-| Puntos      | |
+| Puntos      | Shiomar |
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
