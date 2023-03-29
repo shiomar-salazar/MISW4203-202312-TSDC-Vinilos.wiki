@@ -105,11 +105,11 @@
 |             |         | Sprint              |
 |             |         | Sprint              |
 
-### HU08
-| ID          | HU08 |
+### HU09
+| ID          | HU09 |
 |-------------|------|
-| Nombre      | Asociar tracks con un álbum. |
-| Descripción | Como colleccionista quiero agregar tracks a un álbum para actualizar el catálogo. |
+| Nombre      | Comentar un álbum. |
+| Descripción | . |
 | Puntos      | Shiomar |
 
 | Tareas      | Detalle | Sprint a Realizarse |
