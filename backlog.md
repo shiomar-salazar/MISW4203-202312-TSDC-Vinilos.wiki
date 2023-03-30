@@ -95,7 +95,7 @@
 |-------------|------|
 | Nombre      | Crear álbum |
 | Descripción | Como coleccionista quiero agregar un álbum al listado. |
-| Puntos      | Shiomar |
+| Puntos      | 8 |
 | Criterios de Aceptación | La creación de un nuevo álbum debe ser invocada después de hacer clic en el botón “+” en la ventana de listado de álbumes. | 
 | | La creación de un nuevo álbum debe ser invocada después de hacer clic en el botón “+” en la ventana principal del menú de coleccionista. |
 | | La creación de un nuevo álbum debe llevar a una nueva ventana para ingresar los siguientes datos. |
@@ -118,18 +118,17 @@
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
+| Creación de Ventana de Agregar álbum. | Esta actividad se refiere a la creación de la ventana que llevara el formulario para crear un nuevo álbum. | Sprint 3 |
+| Integrar navegación con vistas existentes. | Esta actividad se refiere a la integración de la nueva ventana a las ventanas ya terminadas. | Sprint 3 |
+| Creación de Servicio para la creación del álbum. | Esta actividad se refiere a la creación del servicio que va a realizar la peticion al backend para la creación del álbum con la información ingresada. | Sprint 3 |
+| Creación de Pruebas E2E. | Esta actividad se refiere a la creación pruebas E2E para la creación de un nuevo álbum. | Sprint 3 |
 
 ### HU09
 | ID          | HU09 |
 |-------------|------|
 | Nombre      | Comentar un álbum. |
 | Descripción | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. |
-| Puntos      | Shiomar |
+| Puntos      | 5 |
 |Criterios de aceptación | La creación de un nuevo comentario debe ser invocada después de hacer clic en el botón “+” en la ventana de detalle de álbum. | 
 | | La creación de un nuevo comentario debe llevar a una nueva ventana para ingresar los siguientes datos. |
 | |El formulario para la creación de un nuevo comentario debe tener un campo de Descripción. |
@@ -142,8 +141,7 @@
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
+| Creación de Ventana de Agregar comentario. | Esta actividad se refiere a la creación de la ventana que llevara el formulario para crear un nuevo comentario. | Sprint 3 |
+| Integrar navegación con vistas existentes. | Esta actividad se refiere a la integración de la nueva ventana a las ventanas ya terminadas. | Sprint 3 |
+| Creación de Servicio para la creación del comentario. | Esta actividad se refiere a la creación del servicio que va a realizar la peticion al backend para la creación del comentario con la información ingresada. | Sprint 3 |
+| Creación de Pruebas E2E. | Esta actividad se refiere a la creación pruebas E2E para la creación de un nuevo comentario. | Sprint 3 |
