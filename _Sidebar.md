@@ -13,3 +13,6 @@ Vinilos TSDC Equipo
 
 -------------
 ### [Sprint 3](Sprint3)
+
+-------------
+### [Recursos](Recursos)
