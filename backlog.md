@@ -96,6 +96,24 @@
 | Nombre      | Crear álbum |
 | Descripción | Como coleccionista quiero agregar un álbum al listado. |
 | Puntos      | Shiomar |
+|Criterios de Aceptacion | La creación de un nuevo álbum debe invocada después de hacer clic en el botón “+” en la ventana de listado de álbumes. | 
+| |La creación de un nuevo álbum debe invocada después de hacer clic en el botón “+” en la ventana principal del menú de coleccionista. |
+| |La creación de un nuevo álbum debe llevar a una nueva ventana para ingresar los siguientes datos. |
+| |El formulario para la creación de un nuevo álbum debe tener un campo de Nombre. |
+| | El campo Nombre deber alfanumérico de máximo 50 caracteres |
+| |El formulario para la creación de un nuevo álbum debe tener un campo de Cover. |
+| | El campo Cover deber ser un enlace a la imagen del álbum |
+| | El campo Cover deber ser un alfanumérico máximo 180 caracteres |
+| |El formulario para la creación de un nuevo álbum debe tener un campo de Fecha de Lanzamiento. |
+| | El campo Fecha de lanzamiento debe ser una fecha con formato DD/MM/AAAA |
+| |El formulario para la creación de un nuevo álbum debe tener un campo de Descripción. |
+| | El campo Descripción deber ser un alfanumérico máximo 255 caracteres |
+| | El formulario para la creación de un nuevo álbum debe tener un campo de Genero. |
+| | El campo Genero deber ser un elemento de la siguiente lista: Classical/Salsa/Rock/ Folk.|
+| |El formulario para la creación de un nuevo álbum debe tener un campo de Disquera. |
+| | El campo Disquera deber ser un elemento de la siguiente lista: Sony Music/EMI/Discos Fuentes/ Elektra/Fania Records.|
+
+
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
