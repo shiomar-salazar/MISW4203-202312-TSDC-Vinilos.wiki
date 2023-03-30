@@ -96,10 +96,10 @@
 | Nombre      | Crear álbum |
 | Descripción | Como coleccionista quiero agregar un álbum al listado. |
 | Puntos      | Shiomar |
-|Criterios de Aceptacion | La creación de un nuevo álbum debe invocada después de hacer clic en el botón “+” en la ventana de listado de álbumes. | 
-| |La creación de un nuevo álbum debe invocada después de hacer clic en el botón “+” en la ventana principal del menú de coleccionista. |
-| |La creación de un nuevo álbum debe llevar a una nueva ventana para ingresar los siguientes datos. |
-| |El formulario para la creación de un nuevo álbum debe tener un campo de Nombre. |
+| Criterios de Aceptación | La creación de un nuevo álbum debe ser invocada después de hacer clic en el botón “+” en la ventana de listado de álbumes. | 
+| | La creación de un nuevo álbum debe ser invocada después de hacer clic en el botón “+” en la ventana principal del menú de coleccionista. |
+| | La creación de un nuevo álbum debe llevar a una nueva ventana para ingresar los siguientes datos. |
+| | El formulario para la creación de un nuevo álbum debe tener un campo de Nombre. |
 | | El campo Nombre deber alfanumérico de máximo 50 caracteres |
 | | El formulario para la creación de un nuevo álbum debe tener un campo de Portada. |
 | | El campo Portada deber ser un enlace a la imagen del álbum |
@@ -112,6 +112,9 @@
 | | El campo Génerodeber ser un elemento de la siguiente lista: Classical/Salsa/Rock/Folk.|
 | | El formulario para la creación de un nuevo álbum debe tener un campo de Disquera. |
 | | El campo Disquera deber ser un elemento de la siguiente lista: Sony Music/EMI/Discos Fuentes/Elektra/Fania Records.|
+| | El formulario para la creación de un nuevo álbum debe tener un botón para aceptar la creación de un álbum con la información proporcionada. |
+| | El formulario para la creación de un nuevo álbum debe tener un botón para cancelar la creación del álbum, borrar la información proporcionada y regresar a la vista de Listado de álbumes. |
+
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
@@ -127,6 +130,15 @@
 | Nombre      | Comentar un álbum. |
 | Descripción | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. |
 | Puntos      | Shiomar |
+|Criterios de aceptación | La creación de un nuevo comentario debe ser invocada después de hacer clic en el botón “+” en la ventana de detalle de álbum. | 
+| | La creación de un nuevo comentario debe llevar a una nueva ventana para ingresar los siguientes datos. |
+| |El formulario para la creación de un nuevo comentario debe tener un campo de Descripción. |
+| | El campo Descripción deber ser un alfanumérico máximo 255 caracteres |
+| |El formulario para la creación de un nuevo comentario debe tener un campo de Valoración. |
+| | El campo Descripción deber ser un numérico con rango entre 0 y 100. |
+| | El formulario para la creación de un nuevo comentario debe tener un botón para aceptar la creación del comentario con la información proporcionada. |
+| | El formulario para la creación de un nuevo comentario debe tener un botón para cancelar la creación del comentario, borrar la información proporcionada y regresar a la vista de Detalle del álbum. |
+
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
