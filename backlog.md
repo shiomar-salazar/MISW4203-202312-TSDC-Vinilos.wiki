@@ -109,7 +109,7 @@
 | ID          | HU09 |
 |-------------|------|
 | Nombre      | Comentar un álbum. |
-| Descripción | . |
+| Descripción | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. |
 | Puntos      | Shiomar |
 
 | Tareas      | Detalle | Sprint a Realizarse |
