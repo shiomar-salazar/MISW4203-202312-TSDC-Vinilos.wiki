@@ -109,7 +109,7 @@
 | | El formulario para la creación de un nuevo álbum debe tener un campo de Descripción. |
 | | El campo Descripción deber ser un alfanumérico máximo 255 caracteres |
 | | El formulario para la creación de un nuevo álbum debe tener un campo de Género. |
-| | El campo Génerodeber ser un elemento de la siguiente lista: Classical/Salsa/Rock/ Folk.|
+| | El campo Génerodeber ser un elemento de la siguiente lista: Classical/Salsa/Rock/Folk.|
 | | El formulario para la creación de un nuevo álbum debe tener un campo de Disquera. |
 | | El campo Disquera deber ser un elemento de la siguiente lista: Sony Music/EMI/Discos Fuentes/Elektra/Fania Records.|
 
