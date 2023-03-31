@@ -72,10 +72,8 @@
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
+| Crear boton en la ventana principal "Ver Coleccionistas"            | Esta actividad se refiere a la creación de una opción en el menu que nos permita ver el listado de coleccionistas        | Sprint 2             |
+| Crear ventana principal Listado de Coleccionistas            | Esta actividad crea la ventana donde se mostrara el listado de coleccionistas existente        | Sprint 2             |
 |             |         | Sprint              |
 
 ### HU06
