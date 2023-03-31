@@ -12,6 +12,7 @@
 | | Se debe visualizar el nombre del álbum al lado derecho de la imagen en miniatura  |
 | | Se debe visualizar el autor del álbum en un tono de letra más claro y su ubicación debe ser inmediatamente debajo del nombre del álbum |
 | |Se deben visualizar en la parte posterior de la ventana los botones Álbumes, Artistas y Coleccionistas  |
+| |Se debe visualizar un botón en forma de flecha  en la parte superior de la ventana, el cual darle clic devolverá a la ventana anterior|
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
@@ -36,6 +37,7 @@
 | |Se debe visualizar el nombre del artista del álbum  |
 | |Se debe visualizar el listado de tracks asociados al álbum  |
 | |El listado de álbumes debe visualizar el nombre y la duración de cada track  |
+| |Se debe visualizar un botón en forma de flecha en la parte superior de la ventana, el cual darle clic devolverá al catálogo de álbumes |
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
