@@ -1,4 +1,4 @@
-Vinilos TSDC Equipo 
+Vinilos TSDC Equipo 6
 -------------
 ### [Inception](Inception)
 * [Backlog](backlog)
