@@ -81,13 +81,17 @@
 |-------------|------|
 | Nombre      | Consultar la información detallada de coleccionista. |
 | Descripción | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |
-| Puntos      | John  |
+| Puntos      | 5  |
+| Criterios de Aceptación| * Al dar seleccionar el coleccionista en el listado de coleccionistas se debe abrir una nueva pantalla que muestre la información del coleccionista. |
+| | * En la  nueva ventana se debe visualizar  la información de coleccionista, que correspondea los siguuientes datos : Nombre, Telefono, email |
+| | * Debe existir un boton para regresar al menu principal |
+
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
+| Crear Evento Ver detalle            | Al dar click a un coleccionista se debe generar un evento que nos lleve a una nueva pantalla que muestre la información del coleccionista        | Sprint 2             |
+| Pantalla detalle del coleccionista            | En la pantalla se debe mostrar el detalle del coleccionista seleccionado mostrando la información de Nombre, Telefono, Email        | Sprint 2             |
+| Boton Volver            | Se debe tener un botón para regresar al menu principal         | Sprint              |
 |             |         | Sprint              |
 |             |         | Sprint              |
 
