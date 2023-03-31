@@ -4,31 +4,46 @@
 | ID          | HU01 |
 |-------------|------|
 | Nombre      | Consultar catálogo de álbumes. |
-| Descripción | Como usuario visitante quiero navegar el catálogo de los álbumes para esoger los que me más me interesan. |
-| Puntos      | Haiber |
+| Descripción | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que me más me interesan. |
+| Puntos      | 8 |
+|Criterios de aceptación | El título de la ventana debe ser Álbumes |
+| | La ventana debe llevar un botón de ordenamiento  en la parte superior |
+| | Se debe visualizar la imagen en miniatura de la caratula del álbum  |
+| | Se debe visualizar el nombre del álbum al lado derecho de la imagen en miniatura  |
+| | Se debe visualizar el autor del álbum en un tono de letra más claro y su ubicación debe ser inmediatamente debajo del nombre del álbum |
+| |Se deben visualizar en la parte posterior de la ventana los botones Álbumes, Artistas y Coleccionistas  |
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
+|      Creación de la ventana Catálogo de álbumes     |    Se implementará la interfaz gráfica correspondiente a la ventana del catálogo de álbumes, que tiene como objetivo listar todos los álbumes que se encuentren registrados en la aplicación.     | Sprint 1             |
+|      Creación del servicio para listar el catálogo de álbumes  |    Se implementará el servicio que consulta el catálogo de álbumes a través del consumo del recurso Get All Albums del API Vynils     | Sprint 1             |
+|      Integración del servicio de consulta de álbumes con la ventana de Catálogo   |      Se integrará la información retornada del servicio de consulta de álbumes con la ventana de Catalogo y se implementará la lógica necesaria para generar la lista deslizable de álbumes, visualización de caratula del álbum en miniatura y transiciones entre ventanas| Sprint 1             |
+|      Creación de pruebas unitarias       |     Se implementarán las pruebas unitarias de la ventana de Catalogo de álbumes, que contemple la validación de componentes en la interfaz como por ejemplo el listado de álbumes obtenidos, y la información del nombre del álbum y autor    | Sprint 1             |
+
 
 ### HU02
 | ID          | HU02 |
 |-------------|------|
-| Nombre      | Consulta la información detallada de un álbum. |
-| Descripción | Como usuario visitante quiero ver el detalle de un álbum para ampliar la informacion sobre él.  |
-| Puntos      | Haiber  |
+| Nombre      | Consulta la información detallada de un álbum |
+| Descripción | Como usuario visitante quiero ver el detalle de un álbum para ampliar la informacion sobre él  |
+| Puntos      | 8  |
+|Criterios de aceptación |  Se debe visualizar la imagen en miniatura de la caratula del álbum  |
+| | Se debe visualizar el nombre del álbum inmediatamente debajo de la caratula del álbum |
+| | Se debe visualizar la fecha de lanzamiento del álbum |
+| |Debajo de la fecha de lanzamiento se debe visualizar la descripción del álbum |
+| |Se debe visualizar el género o los géneros del álbum, y esto debe estar posicionado debajo de la descripción del álbum |
+| |Se debe visualizar la disquera del álbum  |
+| |Se debe visualizar el nombre del artista del álbum  |
+| |Se debe visualizar el listado de tracks asociados al álbum  |
+| |El listado de álbumes debe visualizar el nombre y la duración de cada track  |
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
+|      Creación de la ventana Detalle del Album     |    Se implementará la interfaz gráfica correspondiente a la ventana del álbum seleccionado, que contendrá toda la información referente  a nombre, caratula miniatura, fecha de lanzamiento, genero, disquera, artista y tracks   | Sprint 1            |
+|      Creación del servicio para consultar el detalle del Álbum |    Se implementará el servicio que consulta el detalle del álbum a través del consumo del recurso Get Album By Id del API Vynils     | Sprint 1             |
+|      Integración del servicio de consulta del detalle del álbum con la ventana del detalle |      Se integrará la información retornada del servicio de consulta de detalle de información del álbum con la ventana de Detalle y se implementará la lógica necesaria para generar la lista deslizable de álbumes, visualización de la información del álbum, caratula del álbum en miniatura y transiciones entre ventanas| Sprint 1           |
+|      Creación de pruebas unitarias       |     Se implementarán las pruebas unitarias de la ventana de Detalle del Álbum, que contemple la validación de componentes en la interfaz como por ejemplo la información del nombre del álbum, autor, fecha de lanzamiento, disquera, género y el listado de tracks obtenidos | Sprint 1            |
+
 
 ### HU03
 | ID          | HU03 |
