@@ -66,9 +66,9 @@
 | Nombre      | Consultar listado de coleccionistas. |
 | Descripción | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |
 | Puntos      | 5|
-| Criterios de Aceptación| * En la ventana principal de la aplicacion debe exitir la opción "Ver Coleccionistas" 
-* Al dar click en la opción ver coleccionistas nos lleva a una pantalla con el listado de los coleccionistas
-* La pantalla con el listado debe tener el nombre de cada coleccionista|
+| Criterios de Aceptación| * En la ventana principal de la aplicacion debe exitir la opción "Ver Coleccionistas" |
+||* Al dar click en la opción ver coleccionistas nos lleva a una pantalla con el listado de los coleccionistas|
+||* La pantalla con el listado debe tener el nombre de cada coleccionista|
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
