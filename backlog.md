@@ -57,7 +57,6 @@
 | | * Al dar click en la opción "Catalogo de artistas" nos lleva a una pantalla con el listado de los artistas. |
 | | * La pantalla con el listado debe tener el nombre de cada artista y su correspondiente foto en miniatura |
 | | * Se debe contar con una opcion para ordenar el listado de artistas de forma ascedente o descendente |
-| | * Se debe contar con un boton con el simbolo "+" para agregar un nuevo artista |
 | | * Se debe contar con un botón (flecha hacia atras) para regresar a la ventana "Inicio Visitante" |
 | | * Se debe contar con tres iconos en la parte inferior (Albumes, Artistas, Coleccionistas) para poder desplazarse a otras ventanas. El icono Artistas debe estar resaltado para mostrar al usuario que se encuentra en esa ventana. |
 
