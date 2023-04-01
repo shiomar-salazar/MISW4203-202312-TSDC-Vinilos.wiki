@@ -64,7 +64,7 @@
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
 | Creación de la ventana Catalogo de artistas | Implementacion de la interfaz gráfica que corresponde a la ventana del catálogo de artistas, donde se listaran todos los artistas que se encuentren registrados en la aplicación. | Sprint 1 |
-| Creación del servicio para obtener el catálogo de artistas | Implementacion del servicio que consulta el catálogo de artistas a través del consumo del recurso Get All Artists del API Vynils | Sprint 1 |
+| Creación del servicio para obtener el catálogo de artistas | Implementacion del servicio que consulta el catálogo de artistas a través del consumo del recurso Get FindAll (musicians) del API Vynils | Sprint 1 |
 | Integración del servicio de consulta de artistas con la ventana de Catálogo de artistas | Integracion de la información que retorna el servicio de consulta de artistas con la ventana de Catalogo e implementacion de la lógica necesaria para generar la lista deslizable de artistas, visualización de foto del artista en miniatura, transiciones entre ventanas, y demas funciones auxilares como ordenar listado y agregar artista. | Sprint 1  |
 | Creación de pruebas unitarias | Implementacion de pruebas unitarias para la ventana de Catalogo de artistas, para validar el listado de artistas obtenido y el funcionamiento de los diferentes componentes de esta ventana | Sprint 1 |
 
@@ -73,15 +73,20 @@
 |-------------|------|
 | Nombre      | Consultar la información detallada de un artista. |
 | Descripción | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él |
-| Puntos      | Jorge  |
+| Puntos      | 8  |
+| Criterios de Aceptación | * Al dar click sobre cualquier artista que aparezca en la ventana "Listado de Artistas" nos lleva a una pantalla con el detalle del artista seleccionado. |
+| | * La pantalla con el detalle del artista debe contener una foto del artista en la parte superior de la ventana con su nombre debajo de ella. |
+| | * En la siguiente seccion de la pantalla debe mostrarse una corta biografia del artista |
+| | * En la siguiente seccion de la pantalla se deben mostrar los principales albumes del artista con su respectiva foto en miniatura. |
+| | * En la ultima seccion de la pantalla se deben mostrar el listado de premios asociados al artista |
+| | * Se debe contar con un botón (flecha hacia atras) para regresar a la ventana "Listado de Artistas" |
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
+| Creación de la ventana detalle de artista | Implementacion de la interfaz gráfica que corresponde a la ventana del detalle del artista, donde se mostrara informacion relevante del artista seleccionado. | Sprint 1  |
+| Creación del servicio para obtener el detalle de un artista | Implementacion del servicio que consulta la informacion de un artista a través del consumo del recurso Get musicianID del API Vynils | Sprint 1  |
+| Integración del servicio de consulta de artista con la ventana de detalle de artista | Integracion de la información que retorna el servicio de consulta de un artista con la ventana de detalle e implementacion de la lógica necesaria para generar la lista deslizable con la informacion relevante del artista, visualización de foto y nombre del artista, biografia, albumes principales y premios asociados al artista. | Sprint 1  |
+| Creación de pruebas unitarias | Implementacion de pruebas unitarias para la ventana de detalle de artista, para validar la informacion obtenida del artista y el funcionamiento de los diferentes componentes de esta ventana | Sprint 1  |
 
 ### HU05
 | ID          | HU05 |
