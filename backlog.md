@@ -19,7 +19,7 @@
 |      Creación de la ventana Catálogo de álbumes     |    Se implementará la interfaz gráfica correspondiente a la ventana del catálogo de álbumes, que tiene como objetivo listar todos los álbumes que se encuentren registrados en la aplicación.     | Sprint 1             |
 |      Creación del servicio para listar el catálogo de álbumes  |    Se implementará el servicio que consulta el catálogo de álbumes a través del consumo del recurso Get All Albums del API Vynils     | Sprint 1             |
 |      Integración del servicio de consulta de álbumes con la ventana de Catálogo   |      Se integrará la información retornada del servicio de consulta de álbumes con la ventana de Catalogo y se implementará la lógica necesaria para generar la lista deslizable de álbumes, visualización de caratula del álbum en miniatura y transiciones entre ventanas| Sprint 1             |
-|      Creación de pruebas unitarias       |     Se implementarán las pruebas unitarias de la ventana de Catalogo de álbumes, que contemple la validación de componentes en la interfaz como por ejemplo el listado de álbumes obtenidos, y la información del nombre del álbum y autor    | Sprint 1             |
+|      Implementación de pruebas E2E      |     Se implementarán las pruebas de extremo a extremo de la funcionalidad de Catalogo de álbumes, con la finalidad de validar el correcto funcionamiento y el cumplimento de los diferentes criterios de aceptación establecidos | Sprint 1             |
 
 
 ### HU02
@@ -41,10 +41,10 @@
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
-|      Creación de la ventana Detalle del Album     |    Se implementará la interfaz gráfica correspondiente a la ventana del álbum seleccionado, que contendrá toda la información referente  a nombre, caratula miniatura, fecha de lanzamiento, genero, disquera, artista y tracks   | Sprint 1            |
-|      Creación del servicio para consultar el detalle del Álbum |    Se implementará el servicio que consulta el detalle del álbum a través del consumo del recurso Get Album By Id del API Vynils     | Sprint 1             |
-|      Integración del servicio de consulta del detalle del álbum con la ventana del detalle |      Se integrará la información retornada del servicio de consulta de detalle de información del álbum con la ventana de Detalle y se implementará la lógica necesaria para generar la lista deslizable de álbumes, visualización de la información del álbum, caratula del álbum en miniatura y transiciones entre ventanas| Sprint 1           |
-|      Creación de pruebas unitarias       |     Se implementarán las pruebas unitarias de la ventana de Detalle del Álbum, que contemple la validación de componentes en la interfaz como por ejemplo la información del nombre del álbum, autor, fecha de lanzamiento, disquera, género y el listado de tracks obtenidos | Sprint 1            |
+|      Creación de la ventana Detalle del Album     |    Se implementará la interfaz gráfica correspondiente a la ventana del álbum seleccionado, que contendrá toda la información referente  a nombre, caratula miniatura, fecha de lanzamiento, genero, disquera, artista y tracks   | Sprint 2            |
+|      Creación del servicio para consultar el detalle del Álbum |    Se implementará el servicio que consulta el detalle del álbum a través del consumo del recurso Get Album By Id del API Vynils     | Sprint 2             |
+|      Integración del servicio de consulta del detalle del álbum con la ventana del detalle |      Se integrará la información retornada del servicio de consulta de detalle de información del álbum con la ventana de Detalle y se implementará la lógica necesaria para generar la lista deslizable de álbumes, visualización de la información del álbum, caratula del álbum en miniatura y transiciones entre ventanas| Sprint 2           |
+|      Implementación de pruebas E2E     |     Se implementarán las pruebas de extremo a extremo de la funcionalidad del Detalle de un Álbum especifico, con la finalidad de validar el correcto funcionamiento y el cumplimento de los diferentes criterios de aceptación establecidos | Sprint 2            |
 
 
 ### HU03
