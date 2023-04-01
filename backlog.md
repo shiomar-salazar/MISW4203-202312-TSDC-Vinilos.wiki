@@ -124,7 +124,7 @@
 | Boton Volver            | Se debe tener un botón para regresar al menu principal         | Sprint 3              |
 | Implementar Api Consulta Coleccionista            | Se realizara la implementación del API que permita realizar la consulta del detalle del coleccionista     | Sprint  3             |
 | Crear Set de pruebas Detalle de coleccionistas  | Se creara el set de pruebas E2E que permita garantizar el funcionamiento del detalle de los coleccionistas   | Sprint  3           |
-|Crear Navegación Entre pantallas | Se crearan la navegación entre pantallas que permita llegar a la opción de ver detalle coleccionista adicional, se creara la navegaciión para volver al menu principal | Sprint 3|
+|Crear Navegación Entre pantallas | Se creará la navegación entre pantallas que permita llegar a la opción de ver detalle coleccionista adicional, se creara la navegaciión para volver al menu principal | Sprint 3|
 
 
 ### HU07
