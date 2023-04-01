@@ -157,7 +157,7 @@
 |-------------|---------|---------------------|
 | Creación de Ventana de Agregar álbum. | Esta actividad se refiere a la creación de la ventana que llevara el formulario para crear un nuevo álbum. | Sprint 3 |
 | Creación de Servicio para la creación del álbum. | Esta actividad se refiere a la creación del servicio que va a realizar la peticion al backend para la creación del álbum con la información ingresada. | Sprint 3 |
-| Integrar navegación con vistas existentes. | Se integrará la información retornada del servicio de creación del álbum con la ventana de creación y se implementará la lógica necesaria para generar la lista deslizable de álbumes, visualización de la información del álbum, caratula del álbum en miniatura y transiciones entre ventanas | Sprint 3 |
+| Integrar navegación con vistas existentes. | Se integrará la información retornada del servicio de creación del álbum con la ventana de creación y se implementará la lógica necesaria para generar la lista deslizable de álbumes, visualización de la información del álbum, caratula del álbum en miniatura y transiciones entre ventanas. | Sprint 3 |
 | Creación de Pruebas E2E. | Esta actividad se refiere a la creación pruebas E2E para la creación de un nuevo álbum. | Sprint 3 |
 
 ### HU09
