@@ -101,8 +101,10 @@
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
 | Crear boton en la ventana principal "Ver Coleccionistas"            | Esta actividad se refiere a la creación de una opción en el menu que nos permita ver el listado de coleccionistas        | Sprint 2             |
-| Crear ventana principal Listado de Coleccionistas            | Esta actividad crea la ventana donde se mostrara el listado de coleccionistas existente        | Sprint 2             |
-|             |         | Sprint              |
+| Crear ventana principal Listado de Coleccionistas            | Esta actividad crea la interfaz grafica donde se mostrara el listado de coleccionistas existente        | Sprint 2             |
+|  Implementar API Colesccionistas           | Esta actividad realizara la implementación del API que permitira consultar el listado de conleccionistas registrados en la aplicacion        | Sprint 2              |
+| Crear Set de Pruebas unitarias| Crear el set de pruebas unitarias que nos ayude a garantizar el funcionamiento de la funcionalidad para consultar Coleccionistas |  Sprint 2|
+
 
 ### HU06
 | ID          | HU06 |
