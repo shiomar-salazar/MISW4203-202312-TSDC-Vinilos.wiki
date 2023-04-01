@@ -146,7 +146,7 @@
 | | El formulario para la creación de un nuevo álbum debe tener un campo de Descripción. |
 | | El campo Descripción deber ser un alfanumérico máximo 255 caracteres |
 | | El formulario para la creación de un nuevo álbum debe tener un campo de Género. |
-| | El campo Génerodeber ser un elemento de la siguiente lista: Classical/Salsa/Rock/Folk.|
+| | El campo Género debe ser un elemento de la siguiente lista: Classical/Salsa/Rock/Folk.|
 | | El formulario para la creación de un nuevo álbum debe tener un campo de Disquera. |
 | | El campo Disquera deber ser un elemento de la siguiente lista: Sony Music/EMI/Discos Fuentes/Elektra/Fania Records.|
 | | El formulario para la creación de un nuevo álbum debe tener un botón para aceptar la creación de un álbum con la información proporcionada. |
@@ -156,8 +156,8 @@
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
 | Creación de Ventana de Agregar álbum. | Esta actividad se refiere a la creación de la ventana que llevara el formulario para crear un nuevo álbum. | Sprint 3 |
-| Integrar navegación con vistas existentes. | Esta actividad se refiere a la integración de la nueva ventana a las ventanas ya terminadas. | Sprint 3 |
 | Creación de Servicio para la creación del álbum. | Esta actividad se refiere a la creación del servicio que va a realizar la peticion al backend para la creación del álbum con la información ingresada. | Sprint 3 |
+| Integrar navegación con vistas existentes. | Se integrará la información retornada del servicio de creación del álbum con la ventana de creación y se implementará la lógica necesaria para generar la lista deslizable de álbumes, visualización de la información del álbum, caratula del álbum en miniatura y transiciones entre ventanas | Sprint 3 |
 | Creación de Pruebas E2E. | Esta actividad se refiere a la creación pruebas E2E para la creación de un nuevo álbum. | Sprint 3 |
 
 ### HU09
@@ -168,10 +168,10 @@
 | Puntos      | 5 |
 |Criterios de aceptación | La creación de un nuevo comentario debe ser invocada después de hacer clic en el botón “+” en la ventana de detalle de álbum. | 
 | | La creación de un nuevo comentario debe llevar a una nueva ventana para ingresar los siguientes datos. |
-| |El formulario para la creación de un nuevo comentario debe tener un campo de Descripción. |
+| | El formulario para la creación de un nuevo comentario debe tener un campo de Descripción. |
 | | El campo Descripción deber ser un alfanumérico máximo 255 caracteres |
-| |El formulario para la creación de un nuevo comentario debe tener un campo de Valoración. |
-| | El campo Descripción deber ser un numérico con rango entre 0 y 100. |
+| | El formulario para la creación de un nuevo comentario debe tener un campo de Valoración. |
+| | El campo Valoración debe ser un numérico con rango entre 0 y 100. |
 | | El formulario para la creación de un nuevo comentario debe tener un botón para aceptar la creación del comentario con la información proporcionada. |
 | | El formulario para la creación de un nuevo comentario debe tener un botón para cancelar la creación del comentario, borrar la información proporcionada y regresar a la vista de Detalle del álbum. |
 
@@ -179,6 +179,6 @@
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
 | Creación de Ventana de Agregar comentario. | Esta actividad se refiere a la creación de la ventana que llevara el formulario para crear un nuevo comentario. | Sprint 3 |
-| Integrar navegación con vistas existentes. | Esta actividad se refiere a la integración de la nueva ventana a las ventanas ya terminadas. | Sprint 3 |
 | Creación de Servicio para la creación del comentario. | Esta actividad se refiere a la creación del servicio que va a realizar la peticion al backend para la creación del comentario con la información ingresada. | Sprint 3 |
+| Integrar navegación con vistas existentes. | Se integrará la información retornada del servicio de creación de comentarios con la ventana de Detalle y se implementará la lógica necesaria para generar la lista deslizable de comeentarios, valoración de cada comentario y transiciones entre ventanas. | Sprint 3 |
 | Creación de Pruebas E2E. | Esta actividad se refiere a la creación pruebas E2E para la creación de un nuevo comentario. | Sprint 3 |
