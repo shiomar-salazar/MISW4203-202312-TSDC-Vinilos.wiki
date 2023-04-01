@@ -102,7 +102,8 @@
 | Crear boton en la ventana principal "Ver Coleccionistas"            | Esta actividad se refiere a la creación de una opción en el menu que nos permita ver el listado de coleccionistas        | Sprint 2             |
 | Crear ventana principal Listado de Coleccionistas            | Esta actividad crea la interfaz grafica donde se mostrara el listado de coleccionistas existente        | Sprint 2             |
 |  Implementar API Colesccionistas           | Esta actividad realizara la implementación del API que permitira consultar el listado de conleccionistas registrados en la aplicacion        | Sprint 2              |
-| Crear Set de Pruebas unitarias| Crear el set de pruebas unitarias que nos ayude a garantizar el funcionamiento de la funcionalidad para consultar Coleccionistas |  Sprint 2|
+| Crear Set de Pruebas | Crear el set de pruebas E2E que nos ayude a garantizar el funcionamiento de la funcionalidad para consultar Coleccionistas |  Sprint 2|
+|Crear Navegación Entre pantallas | Se crearan la navegación entre pantallas que permita llegar a la opción de ver el listado de coleccionistas adicional, se creara la navegaciión para volver al menu principal | Sprint 2|
 
 
 ### HU06
@@ -118,11 +119,12 @@
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
-| Crear Evento Ver detalle            | Al dar click a un coleccionista se debe generar un evento que nos lleve a una nueva pantalla que muestre la información del coleccionista        | Sprint 2             |
-| Pantalla detalle del coleccionista            | En la pantalla se debe mostrar el detalle del coleccionista seleccionado mostrando la información de Nombre, Telefono, Email        | Sprint 2             |
-| Boton Volver            | Se debe tener un botón para regresar al menu principal         | Sprint 2              |
-| Implementar Api Consulta Coleccionista            | Se realizara la implementación del API que permita realizar la consulta del detalle del coleccionista     | Sprint  2             |
-| Crear Set de pruebas Detalle de coleccionistas  | Se creara el set de pruebas que permita garantizar el funcionamiento del detalle de los coleccionistas   | Sprint  2           |
+| Crear Evento Ver detalle            | Al dar click a un coleccionista se debe generar un evento que nos lleve a una nueva pantalla que muestre la información del coleccionista        | Sprint 3             |
+| Pantalla detalle del coleccionista            | En la pantalla se debe mostrar el detalle del coleccionista seleccionado mostrando la información de Nombre, Telefono, Email        | Sprint 3             |
+| Boton Volver            | Se debe tener un botón para regresar al menu principal         | Sprint 3              |
+| Implementar Api Consulta Coleccionista            | Se realizara la implementación del API que permita realizar la consulta del detalle del coleccionista     | Sprint  3             |
+| Crear Set de pruebas Detalle de coleccionistas  | Se creara el set de pruebas E2E que permita garantizar el funcionamiento del detalle de los coleccionistas   | Sprint  3           |
+|Crear Navegación Entre pantallas | Se crearan la navegación entre pantallas que permita llegar a la opción de ver detalle coleccionista adicional, se creara la navegaciión para volver al menu principal | Sprint 3|
 
 
 ### HU07
