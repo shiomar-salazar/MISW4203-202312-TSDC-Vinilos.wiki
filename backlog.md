@@ -122,8 +122,9 @@
 | Crear Evento Ver detalle            | Al dar click a un coleccionista se debe generar un evento que nos lleve a una nueva pantalla que muestre la información del coleccionista        | Sprint 2             |
 | Pantalla detalle del coleccionista            | En la pantalla se debe mostrar el detalle del coleccionista seleccionado mostrando la información de Nombre, Telefono, Email        | Sprint 2             |
 | Boton Volver            | Se debe tener un botón para regresar al menu principal         | Sprint 2              |
-|             |         | Sprint              |
-|             |         | Sprint              |
+| Implementar Api Consulta Coleccionista            | Se realizara la implementación del API que permita realizar la consulta del detalle del coleccionista     | Sprint  2             |
+| Crear Set de pruebas Detalle de coleccionistas  | Se creara el set de pruebas que permita garantizar el funcionamiento del detalle de los coleccionistas   | Sprint  2           |
+
 
 ### HU07
 | ID          | HU07 |
