@@ -82,10 +82,10 @@
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
-| Creación de la ventana detalle de artista | Implementacion de la interfaz gráfica que corresponde a la ventana del detalle del artista, donde se mostrara informacion relevante del artista seleccionado. | Sprint 1  |
-| Creación del servicio para obtener el detalle de un artista | Implementacion del servicio que consulta la informacion de un artista a través del consumo del recurso Get musicianID del API Vynils | Sprint 1  |
-| Integración del servicio de consulta de artista con la ventana de detalle de artista | Integracion de la información que retorna el servicio de consulta de un artista con la ventana de detalle e implementacion de la lógica necesaria para generar la lista deslizable con la informacion relevante del artista, visualización de foto y nombre del artista, biografia, albumes principales y premios asociados al artista. | Sprint 1  |
-| Creación de pruebas unitarias | Implementacion de pruebas unitarias para la ventana de detalle de artista, para validar la informacion obtenida del artista y el funcionamiento de los diferentes componentes de esta ventana | Sprint 1  |
+| Creación de la ventana detalle de artista | Implementacion de la interfaz gráfica que corresponde a la ventana del detalle del artista, donde se mostrara informacion relevante del artista seleccionado. | Sprint 2  |
+| Creación del servicio para obtener el detalle de un artista | Implementacion del servicio que consulta la informacion de un artista a través del consumo del recurso Get musicianID del API Vynils | Sprint 2  |
+| Integración del servicio de consulta de artista con la ventana de detalle de artista | Integracion de la información que retorna el servicio de consulta de un artista con la ventana de detalle e implementacion de la lógica necesaria para generar la lista deslizable con la informacion relevante del artista, visualización de foto y nombre del artista, biografia, albumes principales y premios asociados al artista. | Sprint 2  |
+| Creación de pruebas unitarias | Implementacion de pruebas unitarias para la ventana de detalle de artista, para validar la informacion obtenida del artista y el funcionamiento de los diferentes componentes de esta ventana | Sprint 2  |
 
 ### HU05
 | ID          | HU05 |
