@@ -52,15 +52,21 @@
 |-------------|------|
 | Nombre      | Consultar el listado de artistas. |
 | Descripción | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan. |
-| Puntos      | Jorge |
+| Puntos      | 5 |
+| Criterios de Aceptación | * En la ventana "Inicio Visitante" de la aplicacion debe exitir la opción "Catalogo de artistas" |
+| | * Al dar click en la opción "Catalogo de artistas" nos lleva a una pantalla con el listado de los artistas. |
+| | * La pantalla con el listado debe tener el nombre de cada artista y su correspondiente foto en miniatura |
+| | * Se debe contar con una opcion para ordenar el listado de artistas de forma ascedente o descendente |
+| | * Se debe contar con un boton con el simbolo "+" para agregar un nuevo artista |
+| | * Se debe contar con un botón (flecha hacia atras) para regresar a la ventana "Inicio Visitante" |
+| | * * Se debe contar con tres iconos en la parte inferior (Albumes, Artistas, Coleccionistas) para poder desplazarse a otras ventanas. El icono Artistas debe estar resaltado para mostrar al usuario que se encuentra en esa ventana. |
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
-|             |         | Sprint              |
+| Creación de la ventana Catalogo de artistas | Implementacion de la interfaz gráfica que corresponde a la ventana del catálogo de artistas, donde se listaran todos los artistas que se encuentren registrados en la aplicación. | Sprint 1 |
+| Creación del servicio para obtener el catálogo de artistas | Implementacion del servicio que consulta el catálogo de artistas a través del consumo del recurso Get All Artists del API Vynils | Sprint 1 |
+| Integración del servicio de consulta de artistas con la ventana de Catálogo de artistas | Integracion de la información que retorna el servicio de consulta de artistas con la ventana de Catalogo y e implementacion de la lógica necesaria para generar la lista deslizable de artistas, visualización de foto del artista en miniatura, transiciones entre ventanas, y demas funciones auxilares como ordenar listado y agregar artista. | Sprint 1  |
+| Creación de pruebas unitarias | Implementacion de pruebas unitarias de la ventana de Catalogo de artistas, para validar el listado de artistas obtenido y el funcionamiento de los diferentes componentes de esta ventana | Sprint 1 |
 
 ### HU04
 | ID          | HU04 |
