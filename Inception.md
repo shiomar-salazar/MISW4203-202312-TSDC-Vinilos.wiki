@@ -21,7 +21,7 @@
     * Ejecución automática de Pruebas Unitarias al subir un PR.
 
 ### Reuniones Semanales
-| Semana | Día y Hora                   | Evidencia |
-|--------|------------------------------|-----------|
-| 1      | Martes 28-03-2023 8:00pm COT | https://uniandes-edu-co.zoom.us/rec/share/Tt4UUAjVU0FHCg3OTPdImzGkPOvHyyS6U4n8kQFvjR-zY-0XJNq-nOxULopp35sK.FShU0VdD1ya3wZVr    Código de acceso:!16S+v5s |
-| 2      | Lunes 10-04-2023 8:00pm COT  | https://uniandes-edu-co.zoom.us/rec/share/jifL9HbPVsaml0j_RQSOjJhCZoJl8fD7XrRSEWNJOJ0IEGYgwOD8fJvxzNeyBgqf.RfmrJshghGtOW_oQ  Código de acceso:=4KFphx& |
+| Semana | Día y Hora                   | Evidencia | Codigo de Accesso |
+|--------|------------------------------|-----------|-------------------|
+| 1      | Martes 28-03-2023 8:00pm COT | https://uniandes-edu-co.zoom.us/rec/share/Tt4UUAjVU0FHCg3OTPdImzGkPOvHyyS6U4n8kQFvjR-zY-0XJNq-nOxULopp35sK.FShU0VdD1ya3wZVr | Código de acceso:!16S+v5s |
+| 2      | Lunes 10-04-2023 8:00pm COT  | https://uniandes-edu-co.zoom.us/rec/share/jifL9HbPVsaml0j_RQSOjJhCZoJl8fD7XrRSEWNJOJ0IEGYgwOD8fJvxzNeyBgqf.RfmrJshghGtOW_oQ |Código de acceso:=4KFphx& |
