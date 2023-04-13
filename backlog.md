@@ -62,10 +62,10 @@
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
-| Creación de la ventana Catalogo de artistas | Implementacion de la interfaz gráfica que corresponde a la ventana del catálogo de artistas, donde se listaran todos los artistas que se encuentren registrados en la aplicación. | Sprint 1 |
-| Creación del servicio para obtener el catálogo de artistas | Implementacion del servicio que consulta el catálogo de artistas a través del consumo del recurso Get FindAll (musicians) del API Vynils | Sprint 1 |
-| Integración del servicio de consulta de artistas con la ventana de Catálogo de artistas | Integracion de la información que retorna el servicio de consulta de artistas con la ventana de Catalogo e implementacion de la lógica necesaria para generar la lista deslizable de artistas, visualización de foto del artista en miniatura, transiciones entre ventanas, y demas funciones auxilares como ordenar listado y agregar artista. | Sprint 1  |
-| Creación de pruebas unitarias | Implementacion de pruebas unitarias para la ventana de Catalogo de artistas, para validar el listado de artistas obtenido y el funcionamiento de los diferentes componentes de esta ventana | Sprint 1 |
+| Creación de la ventana Catalogo de artistas | Implementacion de la interfaz gráfica que corresponde a la ventana del catálogo de artistas, donde se listaran todos los artistas que se encuentren registrados en la aplicación. | Sprint 2 |
+| Creación del servicio para obtener el catálogo de artistas | Implementacion del servicio que consulta el catálogo de artistas a través del consumo del recurso Get FindAll (musicians) del API Vynils | Sprint 2 |
+| Integración del servicio de consulta de artistas con la ventana de Catálogo de artistas | Integracion de la información que retorna el servicio de consulta de artistas con la ventana de Catalogo e implementacion de la lógica necesaria para generar la lista deslizable de artistas, visualización de foto del artista en miniatura, transiciones entre ventanas, y demas funciones auxilares como ordenar listado y agregar artista. | Sprint 2  |
+| Creación de pruebas unitarias | Implementacion de pruebas unitarias para la ventana de Catalogo de artistas, para validar el listado de artistas obtenido y el funcionamiento de los diferentes componentes de esta ventana | Sprint 2 |
 
 ### HU04
 | ID          | HU04 |
@@ -92,7 +92,7 @@
 |-------------|------|
 | Nombre      | Consultar listado de coleccionistas. |
 | Descripción | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |
-| Puntos      | 5|
+| Puntos      | 5 |
 | Criterios de Aceptación| * En la ventana principal de la aplicacion debe exitir la opción "Ver Coleccionistas" |
 ||* Al dar click en la opción ver coleccionistas nos lleva a una pantalla con el listado de los coleccionistas|
 ||* La pantalla con el listado debe tener el nombre de cada coleccionista|
@@ -182,3 +182,19 @@
 | Creación de Servicio para la creación del comentario. | Esta actividad se refiere a la creación del servicio que va a realizar la peticion al backend para la creación del comentario con la información ingresada. | Sprint 3 |
 | Integrar navegación con vistas existentes. | Se integrará la información retornada del servicio de creación de comentarios con la ventana de Detalle y se implementará la lógica necesaria para generar la lista deslizable de comeentarios, valoración de cada comentario y transiciones entre ventanas. | Sprint 3 |
 | Creación de Pruebas E2E. | Esta actividad se refiere a la creación pruebas E2E para la creación de un nuevo comentario. | Sprint 3 |
+
+# Detalles de Estimación de Puntos
+| Historia de Uusario | Puntos | Explicación |
+|---------------------|--------|-------------|
+| HU01                | 8      | Al ser la primera historia y el equipo tener poca experiencia con Kotlin se le agrego mas puntaje.  |
+| HU02                | 8      | De igual forma al ser la primera historia con detalle se agrega una puntaje alto.   |
+| HU03                | 5      | Al tener la experiencia de una historia similar a la HU01, el puntaje asignado baja a 5.  |
+| HU04                | 8      | Al ser esta una historia de vista de detalle y estas tienen mucha informacion especifica y que no se puede reutilizar se le asigno un puntaje mas alto. |
+| HU05                | 5      | Al tener la experiencia de una historia similar a la HU01, el puntaje asignado baja a 5.  |
+| HU06                | 5      | Aunque esta historia es una vista de detalle, la misma tiene poca informacion que nos permite estimarla en 5 haciendo uso del aprendizaje de las historias ya desarrolladas.  |
+| HU07                | 8      | Al ser esta una historia completamente nueva (creacion en lugar de solo mostrar, el tipo de servicio, la vista, las pruebas) eestamos estimando un puntaje de 8 considerando muchas variables desconocidas a este punto.  |
+| HU09                | 5      | Aunque esta historia es completamente nueva (creacion en lugar de solo mostrar) los campos e informacion a agregar es menor, lo que permite asignare un valor menor con relacion al HU07 |
+
+### Velocidad calculada del equipo: 
+- 18 puntos de Historia de Usuario.
+  - Excepto el primer sprint por la incertidumbre de trabajar con un projecto en Kotlin.
