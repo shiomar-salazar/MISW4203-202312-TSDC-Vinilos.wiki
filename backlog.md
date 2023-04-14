@@ -19,7 +19,7 @@
 |      Creación de la ventana Catálogo de álbumes     |    Se implementará la interfaz gráfica correspondiente a la ventana del catálogo de álbumes, que tiene como objetivo listar todos los álbumes que se encuentren registrados en la aplicación.     | Sprint 1             |
 |      Creación del servicio para listar el catálogo de álbumes  |    Se implementará el servicio que consulta el catálogo de álbumes a través del consumo del recurso Get All Albums del API Vynils     | Sprint 1             |
 |      Integración del servicio de consulta de álbumes con la ventana de Catálogo   |      Se integrará la información retornada del servicio de consulta de álbumes con la ventana de Catalogo y se implementará la lógica necesaria para generar la lista deslizable de álbumes, visualización de caratula del álbum en miniatura y transiciones entre ventanas| Sprint 1             |
-|      Implementación de pruebas E2E      |     Se implementarán las pruebas de extremo a extremo de la funcionalidad de Catalogo de álbumes, con la finalidad de validar el correcto funcionamiento y el cumplimento de los diferentes criterios de aceptación establecidos | Sprint 1             |
+|      Creación de pruebas E2E de la ventana de Catálogo de álbumes  |     Se implementarán las pruebas de extremo a extremo de la funcionalidad de Catalogo de álbumes, con la finalidad de validar el correcto funcionamiento y el cumplimento de los diferentes criterios de aceptación establecidos | Sprint 1             |
 
 
 ### HU02
@@ -44,7 +44,7 @@
 |      Creación de la ventana Detalle del Album     |    Se implementará la interfaz gráfica correspondiente a la ventana del álbum seleccionado, que contendrá toda la información referente  a nombre, caratula miniatura, fecha de lanzamiento, genero, disquera, artista y tracks   | Sprint 2|
 |      Creación del servicio para consultar el detalle del Álbum |    Se implementará el servicio que consulta el detalle del álbum a través del consumo del recurso Get Album By Id del API Vynils     | Sprint 2|
 |      Integración del servicio de consulta del detalle del álbum con la ventana del detalle |      Se integrará la información retornada del servicio de consulta de detalle de información del álbum con la ventana de Detalle y se implementará la lógica necesaria para generar la lista deslizable de álbumes, visualización de la información del álbum, caratula del álbum en miniatura y transiciones entre ventanas| Sprint 2|
-|      Implementación de pruebas E2E     |     Se implementarán las pruebas de extremo a extremo de la funcionalidad del Detalle de un Álbum especifico, con la finalidad de validar el correcto funcionamiento y el cumplimento de los diferentes criterios de aceptación establecidos | Sprint 2|
+|      Creación de pruebas E2E de la ventana Detalle de Álbum   |     Se implementarán las pruebas de extremo a extremo de la funcionalidad del Detalle de un Álbum especifico, con la finalidad de validar el correcto funcionamiento y el cumplimento de los diferentes criterios de aceptación establecidos | Sprint 2|
 
 
 ### HU03
@@ -101,9 +101,9 @@
 |-------------|---------|---------------------|
 | Crear boton en la ventana principal "Ver Coleccionistas"            | Esta actividad se refiere a la creación de una opción en el menu que nos permita ver el listado de coleccionistas        | Sprint 2             |
 | Crear ventana principal Listado de Coleccionistas            | Esta actividad crea la interfaz grafica donde se mostrara el listado de coleccionistas existente        | Sprint 2             |
-|  Implementar API Colesccionistas           | Esta actividad realizara la implementación del API que permitira consultar el listado de conleccionistas registrados en la aplicacion        | Sprint 2              |
-| Crear Set de Pruebas | Crear el set de pruebas E2E que nos ayude a garantizar el funcionamiento de la funcionalidad para consultar Coleccionistas |  Sprint 2|
-|Crear Navegación Entre pantallas | Se crearan la navegación entre pantallas que permita llegar a la opción de ver el listado de coleccionistas adicional, se creara la navegaciión para volver al menu principal | Sprint 2|
+|  Creación del servicio para consultar el listado de Coleccionistas  | Esta actividad realizara la implementación del API que permitira consultar el listado de conleccionistas registrados en la aplicacion        | Sprint 2              |
+| Creación de pruebas E2E de la ventana Listado de Coleccionistas | Crear el set de pruebas E2E que nos ayude a garantizar el funcionamiento de la funcionalidad para consultar Coleccionistas |  Sprint 2|
+|Creación de la navegación de Listado de Coleccionistas| Se crearan la navegación entre pantallas que permita llegar a la opción de ver el listado de coleccionistas adicional, se creara la navegaciión para volver al menu principal | Sprint 2|
 
 
 ### HU06
@@ -119,12 +119,12 @@
 
 | Tareas      | Detalle | Sprint a Realizarse |
 |-------------|---------|---------------------|
-| Crear Evento Ver detalle            | Al dar click a un coleccionista se debe generar un evento que nos lleve a una nueva pantalla que muestre la información del coleccionista        | Sprint 3             |
-| Pantalla detalle del coleccionista            | En la pantalla se debe mostrar el detalle del coleccionista seleccionado mostrando la información de Nombre, Telefono, Email        | Sprint 3             |
+| Creación evento Ver Detalle Coleccionista | Esta actividad consiste en que al dar click a un coleccionista se debe generar un evento que nos lleve a una nueva pantalla que muestre la información del coleccionista   | Sprint 3             |
+| Creación de la ventana Detalle del Coleccionista            | Esta actididad consist en en creación de la pantalla del detalle del coleccionista seleccionado mostrando la información de Nombre, Telefono, Email        | Sprint 3             |
 | Boton Volver            | Se debe tener un botón para regresar al menu principal         | Sprint 3              |
 | Implementar Api Consulta Coleccionista            | Se realizara la implementación del API que permita realizar la consulta del detalle del coleccionista     | Sprint  3             |
-| Crear Set de pruebas Detalle de coleccionistas  | Se creara el set de pruebas E2E que permita garantizar el funcionamiento del detalle de los coleccionistas   | Sprint  3           |
-|Crear Navegación Entre pantallas | Se creará la navegación entre pantallas que permita llegar a la opción de ver detalle coleccionista adicional, se creara la navegaciión para volver al menu principal | Sprint 3|
+| Creación pruebas E2E de la ventana Detalle de coleccionista  | Esta actividad consiste en la creación del set de pruebas E2E que permita garantizar el funcionamiento del detalle de los coleccionistas  | Sprint  3           |
+|Creación de la navegación del Detalle de coleccionista | Esta actividad consiste en la creación de la navegación entre pantallas que permita llegar a la opción de ver detalle coleccionista adicional, se creara la navegaciión para volver al menu principal | Sprint 3|
 
 
 ### HU07
