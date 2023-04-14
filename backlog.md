@@ -121,7 +121,6 @@
 |-------------|---------|---------------------|
 | Creación evento Ver Detalle Coleccionista | Esta actividad consiste en que al dar click a un coleccionista se debe generar un evento que nos lleve a una nueva pantalla que muestre la información del coleccionista   | Sprint 3             |
 | Creación de la ventana Detalle del Coleccionista            | Esta actididad consist en en creación de la pantalla del detalle del coleccionista seleccionado mostrando la información de Nombre, Telefono, Email        | Sprint 3             |
-| Boton Volver            | Se debe tener un botón para regresar al menu principal         | Sprint 3              |
 | Implementar Api Consulta Coleccionista            | Se realizara la implementación del API que permita realizar la consulta del detalle del coleccionista     | Sprint  3             |
 | Creación pruebas E2E de la ventana Detalle de coleccionista  | Esta actividad consiste en la creación del set de pruebas E2E que permita garantizar el funcionamiento del detalle de los coleccionistas  | Sprint  3           |
 |Creación de la navegación del Detalle de coleccionista | Esta actividad consiste en la creación de la navegación entre pantallas que permita llegar a la opción de ver detalle coleccionista adicional, se creara la navegaciión para volver al menu principal | Sprint 3|
