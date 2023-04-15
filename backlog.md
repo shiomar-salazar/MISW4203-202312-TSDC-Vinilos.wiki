@@ -65,7 +65,7 @@
 | Creación de la ventana Catalogo de artistas | Implementacion de la interfaz gráfica que corresponde a la ventana del catálogo de artistas, donde se listaran todos los artistas que se encuentren registrados en la aplicación. | Sprint 1 |
 | Creación del servicio para obtener el catálogo de artistas | Implementacion del servicio que consulta el catálogo de artistas a través del consumo del recurso Get FindAll (musicians) del API Vynils | Sprint 1 |
 | Integración del servicio de consulta de artistas con la ventana de Catálogo de artistas | Integracion de la información que retorna el servicio de consulta de artistas con la ventana de Catalogo e implementacion de la lógica necesaria para generar la lista deslizable de artistas, visualización de foto del artista en miniatura, transiciones entre ventanas, y demas funciones auxilares como ordenar listado y agregar artista. | Sprint 1  |
-| Creación de pruebas unitarias | Implementacion de pruebas unitarias para la ventana de Catalogo de artistas, para validar el listado de artistas obtenido y el funcionamiento de los diferentes componentes de esta ventana | Sprint 1 |
+| Creación de pruebas E2E para catalogo de Artistas | Implementacion de pruebas unitarias para la ventana de Catalogo de artistas, para validar el listado de artistas obtenido y el funcionamiento de los diferentes componentes de esta ventana | Sprint 1 |
 
 ### HU04
 | ID          | HU04 |
