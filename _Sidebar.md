@@ -7,6 +7,9 @@ Vinilos TSDC Equipo 6
 
 -------------
 ### [Sprint 1](Sprint1)
+* [Diseño de Arquitectura](DiseñoA_Sprint1)
+* [Estrategia de Pruebas](Pruebas_Sprint1)
+* [Artefactos de Pruebas](Artefactos_Sprint1)
 
 -------------
 ### [Sprint 2](Sprint2)
