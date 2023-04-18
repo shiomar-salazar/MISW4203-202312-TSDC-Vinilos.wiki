@@ -3,7 +3,7 @@
 En este primer Sprint se trabaja en la Historia de Usuario: 
 
 * HU01: Consultar catálogo de álbumes.
-* HU02: Consulta la información detallada de un álbum.
+* HU03: Consultar el listado de artistas.
 
 Por eso se ha diseñado la siguiente estrategia de pruebas:
 
