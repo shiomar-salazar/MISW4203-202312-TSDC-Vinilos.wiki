@@ -10,6 +10,8 @@ Por eso se ha diseñado la siguiente Arquitectura del Sistema:
 ### MVVM
 ![MVVM_Android](https://user-images.githubusercontent.com/111320185/233661043-8993b2a6-7cfd-4984-9e35-fe92a71ed04c.png)
 
+## Navegacion del Sistema Sprint 1:
+
 
 ## Arquitectura de HU01: Consultar catálogo de álbumes.
 ### Diagrama de Clases
