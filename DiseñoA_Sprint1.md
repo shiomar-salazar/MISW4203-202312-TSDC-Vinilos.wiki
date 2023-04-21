@@ -8,7 +8,7 @@ En este primer Sprint se trabaja en la Historia de Usuario:
 Por eso se ha diseñado la siguiente Arquitectura del Sistema:
 ## Arquitectura Base del sistema:
 ### MVVM
-![MVVM_Android](https://user-images.githubusercontent.com/111320185/232654728-12228269-97ad-4722-b0c1-2b2f346ddaac.png)
+![MVVM_Android](https://user-images.githubusercontent.com/111320185/233661043-8993b2a6-7cfd-4984-9e35-fe92a71ed04c.png)
 
 
 ## Arquitectura de HU01: Consultar catálogo de álbumes.
