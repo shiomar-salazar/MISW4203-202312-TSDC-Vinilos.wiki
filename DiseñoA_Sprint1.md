@@ -24,6 +24,7 @@ Por eso se ha diseñado la siguiente Arquitectura del Sistema:
 ### Diagrama de Clases
 
 ### Diagrama de Paquetes
+![Pateques_HU03](https://user-images.githubusercontent.com/111320185/233669110-846a8395-babc-4a9b-be15-988d07a0988f.png)
 
 ### Diagrama de Componentes
 
