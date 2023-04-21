@@ -15,6 +15,8 @@ Por eso se ha diseñado la siguiente Arquitectura del Sistema:
 
 ## Arquitectura de HU01: Consultar catálogo de álbumes.
 ### Diagrama de Clases
+![image](https://user-images.githubusercontent.com/111320185/233675523-88dc5dbe-4b42-4ba6-a79f-86ccae12adfc.png)
+
 
 ### Diagrama de Paquetes
 ![Pateques_HU01](https://user-images.githubusercontent.com/111320185/233669569-4587cf9a-31af-4880-9c57-399e01a22859.png)
