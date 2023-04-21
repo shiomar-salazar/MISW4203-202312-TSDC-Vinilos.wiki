@@ -13,13 +13,6 @@
 * Medio de Comunicación: Grupo de Slack.
 * Reuniones semanales los lunes y llamadas de Slack en caso de necesitar soporte.
 * Se asignaran solo las actividades de desarrollo con un sprint de adelanto y con base a los comentarios de las retrospectivas se asignaran los sprint posteriores.
-* Flujo de Trabajo: GitFlow.
-  * Rama releases para Entregables.
-  * Rama desarrollo para integrar actividades terminadas.
-  * Ramas feature_XXXXX para implementación de actividades.
-    * Uso de PR aprobados por al menos un compañero de equipo para hacer merge.
-    * Uso de la opción "squash and merge" para los PR's aprobados.
-    * Ejecución automática de Pruebas Unitarias al subir un PR.
 
 ### Reuniones Semanales
 | Semana | Día y Hora                   | Evidencia | Codigo de Accesso |
