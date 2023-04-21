@@ -4,6 +4,7 @@ Vinilos TSDC Equipo 6
 * [Backlog](backlog)
 * [Diseño UX/UI](UX)
 * [Retrospectiva](Retrospectiva)
+* [Flujo de Trabajo](Flujo)
 
 -------------
 ### [Sprint 1](Sprint1)
