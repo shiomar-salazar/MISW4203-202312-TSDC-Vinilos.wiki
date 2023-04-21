@@ -26,6 +26,8 @@ Por eso se ha diseñado la siguiente Arquitectura del Sistema:
 
 ## Arquitectura de HU03: Consultar el listado de artistas.
 ### Diagrama de Clases
+![image](https://user-images.githubusercontent.com/111320185/233676228-b3173350-1ebb-4574-a424-503a2d0f7eac.png)
+
 
 ### Diagrama de Paquetes
 ![Pateques_HU03](https://user-images.githubusercontent.com/111320185/233669110-846a8395-babc-4a9b-be15-988d07a0988f.png)
