@@ -6,14 +6,23 @@ En este primer Sprint se trabaja en la Historia de Usuario:
 * HU03: Consultar el listado de artistas.
 
 Por eso se ha diseñado la siguiente Arquitectura del Sistema:
+
 ## Arquitectura Base del sistema:
 ### MVVM
+Aqui podemos ver laAcquitecutra base del sistema, el cual sera utilizado a lo largo de todo el proyecto.
+
 ![MVVM_Android](https://user-images.githubusercontent.com/111320185/233661043-8993b2a6-7cfd-4984-9e35-fe92a71ed04c.png)
 
-## Navegacion del Sistema Sprint 1:
+### Navegacion del Sistema Sprint 1:
+En esta seccion podemos ver la navegacion que sera implementada para cumplir con la implementacion de las historias seleccionadas.
+Este diagrama se ira actualizado a medida que avancen los sprint de desarrollo agregando las nuevas vistas y navegaciones.
+
 ![Nav_sprint1](https://user-images.githubusercontent.com/111320185/233662645-bf8b3557-de22-4c25-b564-ca0b43277175.png)
 
 ## Arquitectura de HU01: Consultar catálogo de álbumes.
+* Esta historia se centra en poder ver el Catálogo de Albumespresentes en el Backend en forma de lista.
+* Esta vista tiene ser accesible desdel Menu Principal -> Menu de Usuario ya que este solo contiene permisos de lectura mas no de modificacion.
+* En las siguientes secciones se expondra solamente la vista correspondiente a la Historia de Usuarion en cuestion, esto con la finalidad de ayudar al proceso de desarrollo evitando tener informacion innecesaria y ayudando al lector a compreder mejor las Historias de Usuario como elementos individuales.
 ### Diagrama de Clases
 ![image](https://user-images.githubusercontent.com/111320185/233675523-88dc5dbe-4b42-4ba6-a79f-86ccae12adfc.png)
 
@@ -25,9 +34,12 @@ Por eso se ha diseñado la siguiente Arquitectura del Sistema:
 ![Componente_HU01](https://user-images.githubusercontent.com/111320185/233672447-c35e1a98-7066-48b9-96a2-0e03aac37d59.png)
 
 ## Arquitectura de HU03: Consultar el listado de artistas.
+* Esta historia se centra en poder ver el Catálogo de Artistas presentes en el Backend en forma de lista.
+  * En la descripcion del modelo de datos, se expone que los Artistas (Performer) pueden ser Musicos (Musicians) o Bandas (Bands), como equipo se decidio canservar el nombre de Performer pero unicamente incluir los Musicians a la implmentacion, esto con la finalidad de cumplir los tiempos dado el alcance de las 3 iteraciones de desarrollo pero aun asi dejar las bases para la futura integracion de Bands a la aplicacion. 
+* Esta vista tiene ser accesible desdel Menu Principal -> Menu de Usuario ya que este solo contiene permisos de lectura mas no de modificacion.
+* En las siguientes secciones se expondra solamente la vista correspondiente a la Historia de Usuarion en cuestion, esto con la finalidad de ayudar al proceso de desarrollo evitando tener informacion innecesaria y ayudando al lector a compreder mejor las Historias de Usuario como elementos individuales.
 ### Diagrama de Clases
 ![image](https://user-images.githubusercontent.com/111320185/233676228-b3173350-1ebb-4574-a424-503a2d0f7eac.png)
-
 
 ### Diagrama de Paquetes
 ![Pateques_HU03](https://user-images.githubusercontent.com/111320185/233669110-846a8395-babc-4a9b-be15-988d07a0988f.png)
