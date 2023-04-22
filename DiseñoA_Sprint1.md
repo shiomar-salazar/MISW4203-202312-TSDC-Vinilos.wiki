@@ -17,7 +17,8 @@ Aqui podemos ver laAcquitecutra base del sistema, el cual sera utilizado a lo la
 En esta seccion podemos ver la navegacion que sera implementada para cumplir con la implementacion de las historias seleccionadas.
 Este diagrama se ira actualizado a medida que avancen los sprint de desarrollo agregando las nuevas vistas y navegaciones.
 
-![Nav_sprint1](https://user-images.githubusercontent.com/111320185/233662645-bf8b3557-de22-4c25-b564-ca0b43277175.png)
+![Nav_sprint1](https://user-images.githubusercontent.com/111320185/233796791-a6677ce6-c6b4-41b2-b4f6-d2c442ca0260.png)
+
 
 ## Arquitectura de HU01: Consultar catálogo de álbumes.
 * Esta historia se centra en poder ver el Catálogo de Albumespresentes en el Backend en forma de lista.
