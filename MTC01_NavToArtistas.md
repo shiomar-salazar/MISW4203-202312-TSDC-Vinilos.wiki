@@ -7,9 +7,7 @@ La intencion de esta prueba es comprobar que el Listado de Artista es accesible 
 1. Ejecutar la aplicacion en dispositivo fisico desde Android Studio
 2. Una vez cargada la Aplicacion hacer click en el Boton "Menu Usuario"
 3. Hacer click en el Boton "Catalogo de Artistas"
-
-Esperar a se se cargue la informacion del Listado de Artista
-
+   - Esperar a se se cargue la informacion del Listado de Artista
 4. La ventana de Listado de Artista deber ser visible.
 
 ### Resultados Obtenidos
