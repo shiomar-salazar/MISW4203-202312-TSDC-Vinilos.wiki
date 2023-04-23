@@ -18,7 +18,7 @@ Por eso se ha diseñado la siguiente estrategia de pruebas:
 Cada quien documenta sus pruebas manuales de desarrollo aqui
 ***
 * [MTC01 - Navegacion a Listado de Artistas](MTC01_NavToArtistas)
-* [MTC02 - Layout Listado de Artistas](MTC01_LayoutArtistas)
+* [MTC02 - Layout Listado de Artistas](MTC02_LayoutArtistas)
 * [MTC03 - Navegacion desde Listado de Artistas](MTC03_NavFromArtistas)
 
 
