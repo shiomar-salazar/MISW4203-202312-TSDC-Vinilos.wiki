@@ -14,10 +14,12 @@ Por eso se ha diseñado la siguiente estrategia de pruebas:
 - Dedicación Horas/Persona: 2 horas/persona.
 
 ### Pruebas a Ejecutar:
-
 ***
 Cada quien documenta sus pruebas manuales de desarrollo aqui
 ***
+* [MTC01 - Navegacion a Listado de Artistas](MTC01_NavToArtistas)
+* [MTC02 - Layout Listado de Artistas](MTC01_LayoutArtistas)
+* [MTC03 - Navegacion desde Listado de Artistas](MTC03_NavFromArtistas)
 
 
 ## Pruebas Automatizadas:
@@ -31,3 +33,4 @@ Cada quien documenta sus pruebas manuales de desarrollo aqui
 ***
 Pruebas Automatizadas de John
 ***
+* [ATC01 - xxxxxxxxxxxxxx](ATC01_)
