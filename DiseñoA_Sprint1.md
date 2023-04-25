@@ -17,8 +17,7 @@ Aqui podemos ver la Arquitecutra base del sistema, el cual sera utilizado a lo l
 En esta seccion podemos ver la navegacion que sera implementada para cumplir con la implementacion de las historias seleccionadas.
 Este diagrama se ira actualizado a medida que avancen los sprint de desarrollo agregando las nuevas vistas y navegaciones.
 
-![Nav_sprint1](https://user-images.githubusercontent.com/111320185/233796791-a6677ce6-c6b4-41b2-b4f6-d2c442ca0260.png)
-
+![Pateques_HU01](https://user-images.githubusercontent.com/111320185/234149829-edaa3748-7b3f-41dc-a567-05fc602061c8.png)
 
 ## Arquitectura de HU01: Consultar catálogo de álbumes.
 * Esta historia se centra en poder ver el Catálogo de Albumespresentes en el Backend en forma de lista.
@@ -30,8 +29,8 @@ Este diagrama se ira actualizado a medida que avancen los sprint de desarrollo a
 
 ### Diagrama de Paquetes
 En el diagrama es posible evidenciar la implementación de los patrones de diseño MVVM, Repository y Service Adapter, en donde la mayoría de la implementación hasta ahora desarrollada está enfocada a Albums.
-![Pateques_HU01](https://user-images.githubusercontent.com/111320185/234149369-0e59c507-b364-46fc-bc27-4ae0d525ec17.png)
 
+![Pateques_HU01](https://user-images.githubusercontent.com/111320185/234150021-b1916dbf-d880-427d-b2b2-176fc5f4fff6.png)
 
 
 ### Diagrama de Componentes
@@ -47,6 +46,9 @@ En el diagrama es posible evidenciar la implementación de los patrones de dise�
 
 ### Diagrama de Paquetes
 En el diagrama es posible evidenciar la implementación de los patrones de diseño MVVM, Repository y Service Adapter, en donde la mayoría de la implementación hasta ahora desarrollada está enfocada a Artistas (Performers).
+
+![Pateques_HU03](https://user-images.githubusercontent.com/111320185/234149930-c1a903cf-e9d5-48fd-ab38-38ac1677121b.png)
+
 
 ### Diagrama de Componentes
 ![Componente_HU03](https://user-images.githubusercontent.com/111320185/233672490-c8d990ae-ecfa-47ec-9978-28b294895e48.png)
