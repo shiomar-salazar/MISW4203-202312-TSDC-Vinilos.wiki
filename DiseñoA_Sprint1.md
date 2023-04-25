@@ -17,7 +17,7 @@ Aqui podemos ver la Arquitecutra base del sistema, el cual sera utilizado a lo l
 En esta seccion podemos ver la navegacion que sera implementada para cumplir con la implementacion de las historias seleccionadas.
 Este diagrama se ira actualizado a medida que avancen los sprint de desarrollo agregando las nuevas vistas y navegaciones.
 
-![Pateques_HU01](https://user-images.githubusercontent.com/111320185/234149829-edaa3748-7b3f-41dc-a567-05fc602061c8.png)
+![Nav_sprint1](https://user-images.githubusercontent.com/111320185/234150910-68c38c7e-c63b-4fca-9230-afefbe7904ef.png)
 
 ## Arquitectura de HU01: Consultar catálogo de álbumes.
 * Esta historia se centra en poder ver el Catálogo de Albumespresentes en el Backend en forma de lista.
@@ -30,8 +30,7 @@ Este diagrama se ira actualizado a medida que avancen los sprint de desarrollo a
 ### Diagrama de Paquetes
 En el diagrama es posible evidenciar la implementación de los patrones de diseño MVVM, Repository y Service Adapter, en donde la mayoría de la implementación hasta ahora desarrollada está enfocada a Albums.
 
-![Pateques_HU01](https://user-images.githubusercontent.com/111320185/234150021-b1916dbf-d880-427d-b2b2-176fc5f4fff6.png)
-
+![Pateques_HU01](https://user-images.githubusercontent.com/111320185/234150899-49839220-c9ec-479d-b905-85251093de9d.png)
 
 ### Diagrama de Componentes
 ![Componente_HU01](https://user-images.githubusercontent.com/111320185/233672447-c35e1a98-7066-48b9-96a2-0e03aac37d59.png)
