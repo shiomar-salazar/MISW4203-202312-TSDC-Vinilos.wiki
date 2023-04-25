@@ -9,7 +9,7 @@ Por eso se ha diseñado la siguiente Arquitectura del Sistema:
 
 ## Arquitectura Base del sistema:
 ### MVVM
-Aqui podemos ver laAcquitecutra base del sistema, el cual sera utilizado a lo largo de todo el proyecto.
+Aqui podemos ver la Arquitecutra base del sistema, el cual sera utilizado a lo largo de todo el proyecto.
 
 ![MVVM_Android](https://user-images.githubusercontent.com/111320185/233661043-8993b2a6-7cfd-4984-9e35-fe92a71ed04c.png)
 
@@ -29,7 +29,10 @@ Este diagrama se ira actualizado a medida que avancen los sprint de desarrollo a
 
 
 ### Diagrama de Paquetes
-![Pateques_HU01](https://user-images.githubusercontent.com/111320185/233669569-4587cf9a-31af-4880-9c57-399e01a22859.png)
+En el diagrama es posible evidenciar la implementación de los patrones de diseño MVVM, Repository y Service Adapter, en donde la mayoría de la implementación hasta ahora desarrollada está enfocada a Albums.
+![Pateques_HU01](https://user-images.githubusercontent.com/111320185/234149369-0e59c507-b364-46fc-bc27-4ae0d525ec17.png)
+
+
 
 ### Diagrama de Componentes
 ![Componente_HU01](https://user-images.githubusercontent.com/111320185/233672447-c35e1a98-7066-48b9-96a2-0e03aac37d59.png)
@@ -43,7 +46,7 @@ Este diagrama se ira actualizado a medida que avancen los sprint de desarrollo a
 ![image](https://user-images.githubusercontent.com/111320185/233676228-b3173350-1ebb-4574-a424-503a2d0f7eac.png)
 
 ### Diagrama de Paquetes
-![Pateques_HU03](https://user-images.githubusercontent.com/111320185/233669110-846a8395-babc-4a9b-be15-988d07a0988f.png)
+En el diagrama es posible evidenciar la implementación de los patrones de diseño MVVM, Repository y Service Adapter, en donde la mayoría de la implementación hasta ahora desarrollada está enfocada a Artistas (Performers).
 
 ### Diagrama de Componentes
 ![Componente_HU03](https://user-images.githubusercontent.com/111320185/233672490-c8d990ae-ecfa-47ec-9978-28b294895e48.png)
