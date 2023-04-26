@@ -15,7 +15,8 @@ El objetivo de esta prueba es garantizar que los elementos visuales de la ventan
 
 ### Resultados Obtenidos
 
-https://user-images.githubusercontent.com/110913673/234715026-9ca53266-32b5-4aae-8cfd-75f7c65ab473.mp4
+https://user-images.githubusercontent.com/110913673/234716667-9b7587f6-5f27-4c5d-b66b-bea04a96f1d7.mp4
+
 
 ### Issues reportados
 N/A
