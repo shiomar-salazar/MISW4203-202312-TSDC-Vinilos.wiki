@@ -40,7 +40,7 @@ La distribución de las actividades de pruebas y las estrategias de pruebas se m
 | Nivel | Tipo| Técnicas| Objetivo |
 |-------|-----|---------|----------|
 | Sistema | Funcional / Caja Negras / Positiva  | Manual | Estas pruebas generalmente desarrolladas por el desarrollador android se espera que sirvan como guia para el desarrollo de las pruebas automatizadas, que exprese el uso esperado de la aplicaciones. Se espera un reporte manual por prueba.  |
-| Sistema | Funcional / Caja Negras / Positiva  | Automatizada | Estas pruebas seran desarrolladas por un miembro del equipo cuya labor es aumentar el protocolo de pruebas y servir como verificador imparcial que la aplicacion funciona segun el diseño UX/IX esperado. Se esperan scripts de pruebas que sean repetibles y ejecutados en cada sprint. |
+| Sistema | Unitarias / Caja Negras / Positiva  | Automatizada | Estas pruebas seran desarrolladas por un miembro del equipo cuya labor es aumentar el protocolo de pruebas y servir como verificador imparcial que la aplicacion funciona segun el diseño UX/IX esperado. Se esperan scripts de pruebas que sean repetibles y ejecutados en cada sprint. |
 | Sistema | Extremo a Extremo/ Caja Negras / Positiva  | Automatizada | Estas pruebas seran desarrolladas por un miembro del equipo cuya labor es aumentar el protocolo de pruebas y servir como verificador imparcial que la aplicacion funciona de Extremo a Extremo. Se esperan scripts de pruebas que sean repetibles y ejecutados en cada sprint. |
 
 ## Distribucion de Esfuerzos: 
