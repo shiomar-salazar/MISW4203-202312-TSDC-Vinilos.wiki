@@ -18,7 +18,10 @@ La intencion de esta prueba es comprobar que los elementos visuales de la ventan
 ### Resultados Obtenidos
 Todos los elementos presentes
 
-https://user-images.githubusercontent.com/111320185/234740335-8af4fd36-88a5-4c83-ae63-56df53f3e691.mp4
+
+https://user-images.githubusercontent.com/110913673/234743957-4d404a41-ee63-4f1f-a4c1-b566394682b4.mp4
+
+
 
 ### Issues reportados
 N/A
