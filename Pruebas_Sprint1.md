@@ -7,30 +7,48 @@ En este primer Sprint se trabaja en la Historia de Usuario:
 
 Por eso se ha diseñado la siguiente estrategia de pruebas:
 
-## Pruebas Manuales:
-- Recursos Humanos para Diseño: 4 Ingenieros de SW.
-- Recurso Humano para Ejecución: 4 Ingeniero de Software.
-- Recursos tecnológicos: 2 equipo emulado en PC y 2 disositivos Android de prueba.
-- Dedicación Horas/Persona: 2 horas/persona.
+## Objetivo:
 
-### Pruebas a Ejecutar:
-***
-Cada quien documenta sus pruebas manuales de desarrollo aqui
-***
-* [MTC01 - Navegacion a Listado de Artistas](MTC01_NavToArtistas)
-* [MTC02 - Layout Listado de Artistas](MTC02_LayoutArtistas)
-* [MTC03 - Navegacion desde Listado de Artistas](MTC03_NavFromArtistas)
-* [MTC04 - Layout Listado de Álbumes](MTC04_LayoutAlbumes)
+## Contexto de la estrategia
 
-## Pruebas Automatizadas:
-- Recursos Humanos para Diseño: 1 Ingenieros de SW.
-- Recurso Humano para Ejecución: 1 Ingeniero de Software.
-- Recursos tecnológicos: 1 equipo emulado en PC y 1 dispositivos Android de prueba.
-- Dedicación Horas/Persona: 8 horas/persona.
 
-### Pruebas a Ejecutar:
+## Duración de las pruebas:
+Las diferentes pruebas trazadas serán ejecutadas durante un periodo de dos (2) semanas de manera consecutiva con una asignación de 9 horas hombre por semana. Esto da un total de 18 horas totales al sprint, esto constituye un 37.5% de la dedicacion del sprint.
+La distribución de las actividades de pruebas y las estrategias de pruebas se muestran de manera resumida a continuación:
 
-***
-Pruebas Automatizadas de John
-***
-* [ATC01 - xxxxxxxxxxxxxx](ATC01_)
+| Semana | Actividad | Recursos | Horas Totales |
+|--------|-----------|----------|---------------|
+| 3 | Preparacion de ambientes de trabajo. | 4 Ingenieros de SW. | 4 horas |
+| 3 | Inicio de Pruebas Manuales | 1 Ingenieros de SW | 1 horas |
+| 4 | Diseño de Pruebas Automatizadas | 1 Ingeniero de SW | 6 horas |
+| 4 | Ejecución de Pruebas Automatizadas | 1 Ingeniero de SW | 2 horas |
+| 4 | Diseño y ejecucióbn de pruebas manuales | 3 Ingenieros de SW | 6 horas |
+
+## TNT (Técnicas, Niveles y Tipos) de Pruebas:
+
+| Nivel | Tipo| Técnicas| Objetivo |
+|-------|-----|---------|----------|
+|  |  |  |  |
+
+
+## Distribucion de Esfuerzos: 
+En esta Estrategia de Pruebas se espera lograr los objetivos propuestos, por lo que se distribuirán los
+esfuerzos de la siguiente forma:
+
+- Pruebas Manuales (6 horas)
+   - Recursos Humanos para Diseño: 3 Ingenieros de SW.
+      - Dedicación Horas/Persona: 1 horas/persona.
+   - Recurso Humano para Ejecución: 3 Ingeniero de Software.
+      - Dedicación Horas/Persona: 1 horas/persona.
+
+- Pruebas Automatizadas (8 horas)
+   - Recursos Humanos para Diseño: 1 Ingenieros de SW.
+      - Dedicación Horas/Persona: 6 horas/persona.
+   - Recurso Humano para Ejecución: 1 Ingeniero de Software.
+      - Dedicación Horas/Persona: 2 horas/persona.
+
+- Otras actividades (4 horas):
+   - Creacion de ambientes de trabajo.
+      - Recursos Humanos: 4 Ingenieros de SW.
+         - Dedicación Horas/Persona: 1 horas/persona.
+
