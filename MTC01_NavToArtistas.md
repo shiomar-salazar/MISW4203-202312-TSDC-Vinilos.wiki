@@ -11,7 +11,7 @@ La intencion de esta prueba es comprobar que el Listado de Artista es accesible 
 4. La ventana de Listado de Artista deber ser visible.
 
 ### Resultados Esperados
-- Poder llegar desde abrir la aplicacion hasta llegar al listado de Artistas
+- Poder navegar desde inciar la aplicacion hasta el listado de Artistas
 
 ### Resultados Obtenidos
 - Recorrido exitoso
