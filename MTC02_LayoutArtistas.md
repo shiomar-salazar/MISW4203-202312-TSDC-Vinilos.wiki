@@ -12,7 +12,7 @@ La intencion de esta prueba es comprobar que los elementos visuales de la ventan
    - Subcampo para la fecha de nacimiento del Artista.
    - Espacio para la imagen del artista.
 
-## Resultados Esperados
+### Resultados Esperados
 - Poder ver los elementos antes expuestos en la ventana de listado de artista
 
 ### Resultados Obtenidos
