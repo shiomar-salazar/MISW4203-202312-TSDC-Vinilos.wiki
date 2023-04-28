@@ -10,7 +10,7 @@ La intencion de esta prueba es comprobar que el Menu Principal de la Aplicacion 
 3. Utilizando el Boton "Atras <-" en la parte superior Izquierda verifique se se puede acceder al Menu Principal.
 
 ### Resultados Esperados
-Poder llegar desde el listado de Artistas al Menu Principla de la Aplicacion
+Poder llegar desde el listado de Artistas al Menu Principal de la Aplicacion
 
 ### Resultados Obtenidos
 Navegacion Exitosa
