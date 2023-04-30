@@ -13,9 +13,13 @@ El objetivo de esta prueba es garantizar que los elementos visuales de la ventan
    - Espacio para la imagen del álbum.
    - Botón regresar.
 
-### Resultados Obtenidos
+### Resultados Parciales Obtenidos
 
 https://user-images.githubusercontent.com/110913673/234716925-53134dad-9670-42f8-bceb-cdd74922020c.mp4
+
+### Resultados Finales Obtenidos
+https://user-images.githubusercontent.com/111403006/235329272-3505f96e-cf8b-4318-a705-57dfc53b1605.mp4
+
 
 
 ### Issues reportados
