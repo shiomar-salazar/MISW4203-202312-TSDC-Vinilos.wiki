@@ -7,8 +7,8 @@ El objetivo de esta prueba es evidenciar la ejecución de los escenarios de prue
 1. Clonar el proyecto git https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos.git
 2. Abrir la aplicación desde la herramienta Android Studio
 3. Situarse en el paquete `java/com/example/tsdc_vinilos_equipo6/test/`
-3. Dar clic derecho encima de las clases `ArtisListTest` y `Run ArtisListTest`.
-4. Dar clic derecho encima de las clases `AlbumListTest` y `Run AlbumListTest`.
+3. Dar clic derecho encima de la clases `ArtisListTest` y `Run ArtisListTest`.
+4. Dar clic derecho encima de la clases `AlbumListTest` y `Run AlbumListTest`.
 
 ![image](https://user-images.githubusercontent.com/110913673/235392749-b11a35d6-069a-41a9-87ee-7112cbf7700d.png)
 
