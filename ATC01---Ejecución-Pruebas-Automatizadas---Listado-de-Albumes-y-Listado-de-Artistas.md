@@ -1,7 +1,7 @@
 # ATC01 - Ejecucuón Pruebas Automatizadas - Listado de Albumes y Listado de Artistas
 
 ### Proposito de la Prueba
-El objetivo de esta prueba es evidenciar la ejecución de los escenarios de pruebas automatizados correspondientes a las funcionalidades de Listado de Álbumes y venta de Lista de Artistas.
+El objetivo de esta prueba es evidenciar la ejecución de los escenarios de pruebas automatizados (generados con Espresso) correspondientes a las funcionalidades de Listado de Álbumes y venta de Lista de Artistas.
 
 ### Pasos para la Ejecucion de la Prueba
 1. Clonar el proyecto git https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos.git
