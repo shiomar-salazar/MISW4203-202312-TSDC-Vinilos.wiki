@@ -7,4 +7,4 @@
 * [MTC04 - Layout Listado de Álbumes- UNIT](MTC04_LayoutAlbumes)
 
 ## Pruebas Automatizadas:
-* [ATC01 - Ejecución Pruebas E2E Listado de Albumes y Listado de Artistas](ATC01---Ejecución-Pruebas-Automatizadas---Listado-de-Albumes-y-Listado-de-Artistas)
+* [ATC01 Ejecución Pruebas Automatizadas Listado de Albumes y Listado de Artistas](ATC01---Ejecución-Pruebas-Automatizadas---Listado-de-Albumes-y-Listado-de-Artistas)
