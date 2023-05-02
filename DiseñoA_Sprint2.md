@@ -15,6 +15,9 @@ Aqui podemos ver la Arquitecutra base del sistema, el cual sera utilizado a lo l
 ![MVVM_Android](https://user-images.githubusercontent.com/111320185/233661043-8993b2a6-7cfd-4984-9e35-fe92a71ed04c.png)
 
 ### Navegacion del Sistema Sprint 2:
+En el siguiente diagrama se puede observar la navegacion que se implemento en el sprint 1 en color gris, siendo las ventanas nuevas representadas con color.
+![Nav_sprint2](https://user-images.githubusercontent.com/111320185/235560862-78087aaf-1b03-4329-913c-6c027eb760a0.png)
+
 
 ## Arquitectura de HU02: Consulta la información detallada de un álbum.
 ### Diagrama de Clases
