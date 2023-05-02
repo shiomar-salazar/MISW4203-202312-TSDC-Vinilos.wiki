@@ -8,10 +8,22 @@ En este Segundo Sprint se trabaja en las siguientes Historias de Usuario:
 Por eso se ha diseñado la siguiente estrategia de pruebas:
 
 ## Objetivo:
-
+En esta Estrategia de Pruebas se espera lograr lo siguiente:
+1. En el aspecto Administrativo:
+   - Aumentar el inventario de pruebas manuales sobre la aplicacion a desarrollar.
+   - Expandir el repositorio con resultados de pruebas ejecutados que permita ayudar a nuevos miembros del equipo a integrarse.
+   - Ampliar el conocimiento en el desarrollo de pruebas sobre aplicaciones Android.
+2. En el Aspecto Técnico de Pruebas:
+   - Generacion de Scripts para pruebas automatizadas de Navegacion sobre la aplicacion movil.
+   - Generacion de Scripts para pruebas automatizadas de verificacion de elementos de UI/UX.
+   - Generacion de Scripts para pruebas automatizadas de E2E.
 
 ## Contexto de la estrategia
+En este sprint el equipo de desarrollo continuara desarrollando la aplicacion movil de Vinilos como ya se explico anteriormente, incluyendo vistas detallas de algunas informacicones antes desplegadas. Por eso deseamos continuar con el buen progreso alaccanzado hasta ahora aumentando el balance entre pruebas automatizadas y manuales hacia las primeras.
 
+En la interacion pasada se presentaron retos para los cuales el equipo de pruebas tuvo que improvisar y entregar un catalogo de pruebas con mas elementos manuales que automatizados, por eso este sprint se tiene como espectativa correguir las deficiencias en pruebas automatizadas y encaminar mejor el inventario de pruebas con vistas al Sprint 3.
+
+En este segundo sprint el equipo de dsarrollo entregara 3 historias de usuario, por eso se espera entregar scripts de automatizacion que permita validar estas nuevas Historias a Implementar utilizando Espresso que es la herramienta incluida en Android Studio.
 
 ## Duración de las pruebas:
 Las diferentes pruebas trazadas serán ejecutadas durante un periodo de dos (2) semanas de manera consecutiva con una asignación de 2.75 horas hombre por semana. Esto da un total de 22 horas totales al sprint, esto constituye un 34% de la dedicacion del sprint.
