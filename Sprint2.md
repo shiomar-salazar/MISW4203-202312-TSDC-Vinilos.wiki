@@ -3,6 +3,7 @@
 * [Diseño de Arquitectura](DiseñoA_Sprint2)
 * [Estrategia de Pruebas](Pruebas_Sprint2)
   * [Artefactos de Pruebas](Artefactos_Sprint2)
+* [Perfilamiento de la Aplicacion](Perfilamiento_S2)
 * [Retrospectiva](RetrospectivaS2)
 
 
