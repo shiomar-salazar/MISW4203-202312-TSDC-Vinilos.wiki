@@ -27,14 +27,15 @@ En el siguiente diagrama se puede observar la navegacion que se implemento en el
 ### Diagrama de Clases
 ![image](https://user-images.githubusercontent.com/111320185/235803953-08a6bd92-df62-4b8b-9ae3-a42777819933.png)
 
-
 ### Diagrama de Paquetes
 * Algunos elementos en este diagrama son compartidos con el Catalogo de álbumes pero aun asi representa una vista completa de los paquetes involucrados en esta Historia de Usuario
 
+![Paquetes_HU02](https://user-images.githubusercontent.com/111320185/235807769-4906093c-1b4f-4ed4-860f-2dd43c72a695.png)
 
 ### Diagrama de Componentes
 * Este diagrama es el mismo que el presentado para la HU01, ya que forma parte del mismo componente.
 ![Componente_HU02](https://user-images.githubusercontent.com/111320185/235573399-8efdc8e3-a6a0-45c0-af0b-64e08da860df.png)
+
 
 
 ## Arquitectura de HU04: Consultar la información detallada de un Artista.
@@ -45,15 +46,14 @@ En el siguiente diagrama se puede observar la navegacion que se implemento en el
 ### Diagrama de Clases
 ![image](https://user-images.githubusercontent.com/111320185/235804775-9b949db4-eac0-4566-ab52-f1d47f415d15.png)
 
-
 ### Diagrama de Paquetes
 * Algunos elementos en este diagrama son compartidos con el Catalogo de Artista pero aun asi representa una vista completa de los paquetes involucrados en esta Historia de Usuario
-
-
+![Paquetes_HU04](https://user-images.githubusercontent.com/111320185/235808055-f6519d0d-1d9c-437d-9488-bdc8e6b98592.png)
 
 ### Diagrama de Componentes
 * Este diagrama es el mismo que el presentado para la HU03, ya que forma parte del mismo componente.
 ![Componente_HU04](https://user-images.githubusercontent.com/111320185/235573414-8e4ac6fc-26b5-46d6-9c68-b6c9fdd2b7d3.png)
+
 
 
 ## Arquitectura de HU05: Consultar listado de coleccionistas.
@@ -68,7 +68,5 @@ En el siguiente diagrama se puede observar la navegacion que se implemento en el
 En el diagrama es posible evidenciar la implementación de los patrones de diseño MVVM, Repository y Service Adapter, en donde la mayoría de la implementación hasta ahora desarrollada está enfocada a Colleccionista (Collector).
 ![Paquetes_HU05](https://user-images.githubusercontent.com/111320185/235574408-7aa4ca57-0d3a-4347-92db-785b80a73494.png)
 
-
 ### Diagrama de Componentes
 ![Componente_HU05](https://user-images.githubusercontent.com/111320185/235561312-e527a68b-3625-40fa-ab4e-6e366f854c7f.png)
-
