@@ -10,4 +10,4 @@
 
 
 ### Archivo de Trabajo Miro:
-https://miro.com/app/board/uXjVMNKUnbM=/
+https://miro.com/app/board/uXjVMNKUknE=/
