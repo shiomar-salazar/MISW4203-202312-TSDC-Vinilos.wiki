@@ -23,22 +23,33 @@ En el siguiente diagrama se puede observar la navegacion que se implemento en el
 * Esta historia se centra en poder ver el Detalle los álbum previamente presentados en forma de Lista.
 * Esta vista tiene ser accesible desdel Menu Principal -> Menu de Usuario -> Catálogo de álbumes, seleccionando cada álbum para ver el detalle, ya que este solo contiene permisos de lectura mas no de modificacion.
 * En las siguientes secciones se expondra solamente la vista correspondiente a la Historia de Usuarion en cuestion, esto con la finalidad de ayudar al proceso de desarrollo evitando tener informacion innecesaria y ayudando al lector a compreder mejor las Historias de Usuario como elementos individuales.
+
 ### Diagrama de Clases
+![image](https://user-images.githubusercontent.com/111320185/235803953-08a6bd92-df62-4b8b-9ae3-a42777819933.png)
+
 
 ### Diagrama de Paquetes
+* Algunos elementos en este diagrama son compartidos con el Catalogo de álbumes pero aun asi representa una vista completa de los paquetes involucrados en esta Historia de Usuario
+
 
 ### Diagrama de Componentes
 * Este diagrama es el mismo que el presentado para la HU01, ya que forma parte del mismo componente.
 ![Componente_HU02](https://user-images.githubusercontent.com/111320185/235573399-8efdc8e3-a6a0-45c0-af0b-64e08da860df.png)
 
 
-## Arquitectura de HU04: Consultar la información detallada de un artista.
+## Arquitectura de HU04: Consultar la información detallada de un Artista.
 * Esta historia se centra en poder ver el Detalle los Artistas previamente presentados en forma de Lista.
 * Esta vista tiene ser accesible desdel Menu Principal -> Menu de Usuario -> Catálogo de Artistas, seleccionando cada artista para ver el detalle, ya que este solo contiene permisos de lectura mas no de modificacion.
 * En las siguientes secciones se expondra solamente la vista correspondiente a la Historia de Usuarion en cuestion, esto con la finalidad de ayudar al proceso de desarrollo evitando tener informacion innecesaria y ayudando al lector a compreder mejor las Historias de Usuario como elementos individuales.
+
 ### Diagrama de Clases
+![image](https://user-images.githubusercontent.com/111320185/235804775-9b949db4-eac0-4566-ab52-f1d47f415d15.png)
+
 
 ### Diagrama de Paquetes
+* Algunos elementos en este diagrama son compartidos con el Catalogo de Artista pero aun asi representa una vista completa de los paquetes involucrados en esta Historia de Usuario
+
+
 
 ### Diagrama de Componentes
 * Este diagrama es el mismo que el presentado para la HU03, ya que forma parte del mismo componente.
