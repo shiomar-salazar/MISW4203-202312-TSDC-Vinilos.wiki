@@ -3,7 +3,7 @@
 ## Imagen del resultado de la Restrospectiva
 
 
-## Compromisos y acciones de Mejora resultantes del Sprint 1:
+## Compromisos y acciones de Mejora resultantes del Sprint 2:
 
 ## Grabaciónde Retrospectiva:
 
