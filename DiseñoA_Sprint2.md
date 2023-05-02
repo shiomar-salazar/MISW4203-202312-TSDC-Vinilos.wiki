@@ -37,6 +37,8 @@ En el siguiente diagrama se puede observar la navegacion que se implemento en el
 ### Diagrama de Clases
 
 ### Diagrama de Paquetes
+![Paquetes_HU05](https://user-images.githubusercontent.com/111320185/235561192-1353cd85-0762-4301-8495-fdc8f78d4212.png)
+
 
 ### Diagrama de Componentes
 
