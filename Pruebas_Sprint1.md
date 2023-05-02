@@ -1,6 +1,6 @@
 # Estrategia de Pruebas Sprint 1
 
-En este primer Sprint se trabaja en la Historia de Usuario: 
+En este primer Sprint se trabajara en las siguientes Historias de Usuario: 
 
 * HU01: Consultar catálogo de álbumes.
 * HU03: Consultar el listado de artistas.
