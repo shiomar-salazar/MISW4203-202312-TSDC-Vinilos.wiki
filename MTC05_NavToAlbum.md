@@ -15,6 +15,7 @@ La intencion de esta prueba es comprobar que el Listado de Álbumes sea accesibl
 
 ### Resultados Obtenidos
 - Recorrido exitoso
+Uploading Record_2023-05-02-10-27-54.mp4…
 
 
 ### Issues reportados
