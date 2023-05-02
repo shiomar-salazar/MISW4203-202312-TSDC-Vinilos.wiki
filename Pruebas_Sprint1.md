@@ -24,7 +24,7 @@ En este sprint el equipo de desarrollo empezara con las labores de desarrolla la
 Como durante este sprint el equipo de desarrollo se comprometio a entregar dos historias de usuario completas se espera poder entregar scripts de automatizacion sobre dichas Historias de Usuario, creados en la Herramienta Espresso incluida en las herramientas que trae Android Studio.
 
 ## Duración de las pruebas:
-Las diferentes pruebas trazadas serán ejecutadas durante un periodo de dos (2) semanas de manera consecutiva con una asignación de 2.25 horas hombre por semana. Esto da un total de 18 horas totales al sprint, esto constituye un 37.5% de la dedicacion del sprint.
+Las diferentes pruebas trazadas serán ejecutadas durante un periodo de dos (2) semanas de manera consecutiva con una asignación de 2.25 horas hombre por semana. Esto da un total de 18 horas totales al sprint, esto constituye un 28% de la dedicacion del sprint.
 La distribución de las actividades de pruebas y las estrategias de pruebas se muestran de manera resumida a continuación:
 
 | Semana | Actividad | Recursos | Horas Totales |
