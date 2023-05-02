@@ -15,6 +15,7 @@ Poder llegar desde el listado de Coleccionista al Menu Principal de la Aplicacio
 ### Resultados Obtenidos
 Navegacion Exitosa
 
+https://user-images.githubusercontent.com/111320185/235731982-e25fa317-879e-430a-99db-96548acd49e8.mp4
 
 
 ### Issues reportados
