@@ -12,10 +12,11 @@ Por eso se ha diseñado la siguiente Arquitectura del Sistema:
 ### MVVM
 Aqui podemos ver la Arquitecutra base del sistema, el cual sera utilizado a lo largo de todo el proyecto.
 
-![MVVM_Android](https://user-images.githubusercontent.com/111320185/233661043-8993b2a6-7cfd-4984-9e35-fe92a71ed04c.png)
+![MVVM_Android_2](https://user-images.githubusercontent.com/111320185/235562469-1f476523-b056-45d8-980e-c9b629eb16e8.png)
 
 ### Navegacion del Sistema Sprint 2:
-En el siguiente diagrama se puede observar la navegacion que se implemento en el sprint 1 en color gris, siendo las ventanas nuevas representadas con color.
+En el siguiente diagrama se puede observar la navegacion que se implemento en el Sprint 1 en blanco y negro, siendo las ventanas nuevas representadas con color.
+
 ![Nav_sprint2](https://user-images.githubusercontent.com/111320185/235561427-53a6035c-7117-41b4-9e32-a1144b4b1591.png)
 
 
@@ -35,7 +36,12 @@ En el siguiente diagrama se puede observar la navegacion que se implemento en el
 ### Diagrama de Componentes
 
 ## Arquitectura de HU05: Consultar listado de coleccionistas.
+* Esta historia se centra en poder ver el Catálogo de Coleccionistas spresentes en el Backend en forma de lista.
+* Esta vista tiene ser accesible desdel Menu Principal -> Menu de Usuario ya que este solo contiene permisos de lectura mas no de modificacion.
+* En las siguientes secciones se expondra solamente la vista correspondiente a la Historia de Usuarion en cuestion, esto con la finalidad de ayudar al proceso de desarrollo evitando tener informacion innecesaria y ayudando al lector a compreder mejor las Historias de Usuario como elementos individuales.
+
 ### Diagrama de Clases
+![image](https://user-images.githubusercontent.com/111320185/235562140-e3c581c2-99c0-4466-8ed5-0e5d494febe5.png)
 
 ### Diagrama de Paquetes
 En el diagrama es posible evidenciar la implementación de los patrones de diseño MVVM, Repository y Service Adapter, en donde la mayoría de la implementación hasta ahora desarrollada está enfocada a Colleccionista (Collector).
