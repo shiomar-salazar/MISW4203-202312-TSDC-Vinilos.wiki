@@ -16,7 +16,8 @@ Aqui podemos ver la Arquitecutra base del sistema, el cual sera utilizado a lo l
 
 ### Navegacion del Sistema Sprint 2:
 En el siguiente diagrama se puede observar la navegacion que se implemento en el sprint 1 en color gris, siendo las ventanas nuevas representadas con color.
-![Nav_sprint2](https://user-images.githubusercontent.com/111320185/235560862-78087aaf-1b03-4329-913c-6c027eb760a0.png)
+![Nav_sprint2](https://user-images.githubusercontent.com/111320185/235561427-53a6035c-7117-41b4-9e32-a1144b4b1591.png)
+
 
 
 ## Arquitectura de HU02: Consulta la información detallada de un álbum.
