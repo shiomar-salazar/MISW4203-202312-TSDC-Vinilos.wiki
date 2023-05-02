@@ -1,4 +1,4 @@
-# ATC01 - Navegacion Automatizada a Listado de Artista 
+# ATC02 - Navegacion Automatizada a Listado de Artista 
 
 ### Proposito de la Prueba
 La intencion de esta prueba es comprobar que el Listado de Artista es accesible desde el Menu Principal de la Aplicacion sin inconvenientes y de forma natural y fluida.
