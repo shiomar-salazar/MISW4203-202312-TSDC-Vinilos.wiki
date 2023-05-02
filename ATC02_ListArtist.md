@@ -19,6 +19,9 @@ https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/blob/main/app/sr
 ### Resultados Obtenidos
 - Recorrido exitoso
 
+![image](https://user-images.githubusercontent.com/111320185/235802040-5c48ce2f-0343-4e18-b7a8-bfc432c2ce00.png)
+
+
 
 ### Issues reportados
 N/A
