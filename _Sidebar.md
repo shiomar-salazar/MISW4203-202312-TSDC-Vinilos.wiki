@@ -18,6 +18,7 @@ Vinilos TSDC Equipo 6
 * [Diseño de Arquitectura](DiseñoA_Sprint2)
 * [Estrategia de Pruebas](Pruebas_Sprint2)
   * [Artefactos de Pruebas](Artefactos_Sprint2)
+* [Perfilamiento de la Aplicacion](Perfilamiento_S2)
 * [Retrospectiva](RetrospectivaS2)
 
 -------------
@@ -25,6 +26,7 @@ Vinilos TSDC Equipo 6
 * [Diseño de Arquitectura](DiseñoA_Sprint3)
 * [Estrategia de Pruebas](Pruebas_Sprint3)
   * [Artefactos de Pruebas](Artefactos_Sprint3)
+* [Perfilamiento de la Aplicacion](Perfilamiento_S3)
 * [Retrospectiva](RetrospectivaS3)
 
 -------------
