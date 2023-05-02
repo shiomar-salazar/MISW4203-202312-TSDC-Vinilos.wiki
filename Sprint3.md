@@ -1,8 +1,12 @@
 # Sprint 3:
+* [Diseño de Arquitectura](DiseñoA_Sprint3)
+* [Estrategia de Pruebas](Pruebas_Sprint3)
+  * [Artefactos de Pruebas](Artefactos_Sprint3)
+* [Retrospectiva](RetrospectivaS3)
 
 
 ### Reuniones Semanales
-| Semana | Día y Hora                  | Evidencia |
-|--------|-----------------------------|-----------|
-| 7      | Lunes 15-05-2023 8:00pm COT | |
-| 8      | Lunes 22-05-2023 8:00pm COT | |
+| Semana | Día y Hora                  | Evidencia | Código de acceso |
+|--------|-----------------------------|-----------|------------------|
+| 7      | Lunes 15-05-2023 8:00pm COT | |  |
+| 8      | Lunes 22-05-2023 8:00pm COT | |  |
