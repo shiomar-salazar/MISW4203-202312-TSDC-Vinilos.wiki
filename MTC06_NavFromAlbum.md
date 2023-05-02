@@ -15,7 +15,7 @@ Poder llegar desde el Listado de Álbumes al Menu Principal de la Aplicacion
 ### Resultados Obtenidos
 Navegacion Exitosa
 
-
+https://user-images.githubusercontent.com/111320185/235728891-83a5681b-bc6c-4e5b-bbe2-4fcf5e1c8507.mp4
 
 ### Issues reportados
 N/A
