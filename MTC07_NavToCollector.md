@@ -16,6 +16,7 @@ La intencion de esta prueba es comprobar que el Listado de Coleccionista sea acc
 ### Resultados Obtenidos
 - Recorrido exitoso
 
+https://user-images.githubusercontent.com/111320185/235731810-fa9619a6-fada-4a78-ab35-56bb0bd0753a.mp4
 
 ### Issues reportados
 N/A
