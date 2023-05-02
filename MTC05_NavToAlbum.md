@@ -15,8 +15,8 @@ La intencion de esta prueba es comprobar que el Listado de Álbumes sea accesibl
 
 ### Resultados Obtenidos
 - Recorrido exitoso
-Uploading Record_2023-05-02-10-27-54.mp4…
 
+https://user-images.githubusercontent.com/111320185/235728622-983c9002-5458-42ae-a346-39029a41b20f.mp4
 
 ### Issues reportados
 N/A
