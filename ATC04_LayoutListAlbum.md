@@ -1,4 +1,4 @@
-# ATC04 - Verificacion Automatizada del Layout Listado de Coleccionista
+# ATC04 - Verificacion Automatizada al Layout Listado de Álbumes
 
 ### Proposito de la Prueba
 
