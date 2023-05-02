@@ -1,4 +1,4 @@
-# MTC07 - Navegacion Automatizada a Listado de Coleccionista
+# ATC03 - Navegacion Automatizada a Listado de Coleccionista
 
 ### Proposito de la Prueba
 La intencion de esta prueba es comprobar que el Listado de Coleccionista sea accesible desde el Menu Principal de la Aplicacion sin inconvenientes y de forma natural y fluida.
