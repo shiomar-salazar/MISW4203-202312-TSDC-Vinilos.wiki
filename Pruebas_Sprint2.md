@@ -1,4 +1,4 @@
-# Estrategia de Pruebas Sprint 1
+# Estrategia de Pruebas Sprint 2
 En este Segundo Sprint se trabaja en las siguientes Historias de Usuario:
 
 * HU02: Consulta la información detallada de un álbum.
