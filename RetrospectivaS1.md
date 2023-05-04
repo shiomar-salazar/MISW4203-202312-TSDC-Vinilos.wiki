@@ -9,7 +9,9 @@
 
 
 ## Grabaciónde Retrospectiva:
+https://uniandes-edu-co.zoom.us/rec/share/ZnXqE6LxoJhpdBcf_qX1S69bIKRIhgvBTELbFxvxHdCtOolpkMoUn2d0esk3smQ.j5BuLnf0bR5N8BW5
 
+Código de acceso: #N$sv5MS
 
 ### Archivo de Trabajo Miro:
 https://miro.com/app/board/uXjVMNKFj64=/
