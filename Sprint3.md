@@ -1,4 +1,4 @@
-# Sprint 2:
+# Sprint 3:
 
 ## Contenido
 * [Diseño de Arquitectura](DiseñoA_Sprint3)
