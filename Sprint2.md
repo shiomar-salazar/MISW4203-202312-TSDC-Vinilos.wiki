@@ -5,6 +5,7 @@
 * [Estrategia de Pruebas](Pruebas_Sprint2)
   * [Artefactos de Pruebas](Artefactos_Sprint2)
 * [Perfilamiento de la Aplicacion](Perfilamiento_S2)
+* [Micro-optimizaciones](Micro_S2)
 * [Retrospectiva](RetrospectivaS2)
 
 
