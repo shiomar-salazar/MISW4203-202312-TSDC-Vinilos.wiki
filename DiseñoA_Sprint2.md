@@ -25,7 +25,7 @@ En el siguiente diagrama se puede observar la navegacion que se implemento en el
 * En las siguientes secciones se expondra solamente la vista correspondiente a la Historia de Usuarion en cuestion, esto con la finalidad de ayudar al proceso de desarrollo evitando tener informacion innecesaria y ayudando al lector a compreder mejor las Historias de Usuario como elementos individuales.
 
 ### Diagrama de Clases
-![image](https://user-images.githubusercontent.com/111320185/235803953-08a6bd92-df62-4b8b-9ae3-a42777819933.png)
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/7473906c-6281-4a97-a102-34d61bba6b01)
 
 ### Diagrama de Paquetes
 * Algunos elementos en este diagrama son compartidos con el Catalogo de álbumes pero aun asi representa una vista completa de los paquetes involucrados en esta Historia de Usuario
