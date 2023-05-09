@@ -20,3 +20,6 @@ En esta seccion se agregan todo el catalogo de pruebas (incluidas las del Sprint
 * [ATC04 - Verificacion Automatizada al Layout Listado de Álbumes](ATC04_LayoutListAlbum)
 * [ATC05 - Verificacion Automatizada al Layout Listado de Artistas](ATC05_LayoutListArtist)
 * [ATC06 - Verificacion Automatizada al Layout Listado de Coleccionista](ATC06_LayoutListCollector)
+
+## Pruebas de Reconocimiento:
+* [Ripper FireBase Sprint 2](ripper_S2)
