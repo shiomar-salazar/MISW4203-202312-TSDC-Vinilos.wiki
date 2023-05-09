@@ -14,4 +14,4 @@ https://uniandes-edu-co.zoom.us/rec/share/ZnXqE6LxoJhpdBcf_qX1S69bIKRIhgvBTELbFx
 Código de acceso: #N$sv5MS
 
 ### Archivo de Trabajo Miro:
-https://miro.com/app/board/uXjVMNKFj64=/
+https://miro.com/app/board/uXjVMNKFj64=/?share_link_id=154859267477
