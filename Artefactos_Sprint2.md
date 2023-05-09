@@ -22,4 +22,5 @@ En esta seccion se agregan todo el catalogo de pruebas (incluidas las del Sprint
 * [ATC06 - Verificacion Automatizada al Layout Listado de Coleccionista](ATC06_LayoutListCollector)
 
 ## Pruebas de Reconocimiento:
-* [Ripper FireBase Sprint 2](ripper_S2)
+* [Ripper Firebase Sprint 2](ripper_S2)
+* [Money Sprint 2](Monkey_S2)
