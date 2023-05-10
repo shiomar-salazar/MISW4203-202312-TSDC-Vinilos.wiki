@@ -54,4 +54,13 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 | 2  |  |  |
 | 3  |  |  |
 
+### Uso de Red
+
+| ID | Cosumo Maximo | Cosumo Minimo | 
+|----|---------------|---------------|
+| 1  |  |  |
+| 2  |  |  |
+| 3  |  |  |
+
+
 
