@@ -1,4 +1,6 @@
-# ATC07 - Navegacion Automatizada a Detalle de Coleccionista
+# ATC09 - Navegacion Automatizada a Detalle de Coleccionista
+
+> Este es un placeholder, el feature esta planeado para el Sprint 3.
 
 ### Proposito de la Prueba
 
