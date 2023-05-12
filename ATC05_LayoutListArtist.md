@@ -1,7 +1,7 @@
 # ATC05 - Verificacion Automatizada al Layout Listado de Artista
 
 ### Proposito de la Prueba
-Con esta pruebas se espera poder validar que los elementos de la vista de detalle de Artistas sea la esperada.
+Con esta prueba se espera poder validar que los elementos de la vista de detalle de Artistas sea la esperada.
 
 ### Pasos para la Ejecucion de la Prueba
 * Ejecutar la aplicacion en dispositivo fisico desde Android Studio
