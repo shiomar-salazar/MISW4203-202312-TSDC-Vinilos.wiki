@@ -17,6 +17,7 @@ En esta Estrategia de Pruebas se espera lograr lo siguiente:
    - Generacion de Scripts para pruebas automatizadas de Navegacion sobre la aplicacion movil.
    - Generacion de Scripts para pruebas automatizadas de verificacion de elementos de UI/UX.
    - Generacion de Scripts para pruebas automatizadas de E2E.
+   - Realizar un analisis de Desempeño (Perfilamiento) de la aplicacion.
 
 ## Contexto de la estrategia
 En este sprint el equipo de desarrollo continuara desarrollando la aplicacion movil de Vinilos como ya se explico anteriormente, incluyendo vistas detallas de algunas informacicones antes desplegadas. Por eso deseamos continuar con el buen progreso alaccanzado hasta ahora aumentando el balance entre pruebas automatizadas y manuales hacia las primeras.
@@ -58,3 +59,14 @@ esfuerzos de la siguiente forma:
       - Dedicación Horas/Persona: 6 horas/persona.
    - Recurso Humano para Ejecución: 2 Ingeniero de Software.
       - Dedicación Horas/Persona: 1 horas/persona.
+
+## Analisis de Desempeño:
+Durante este sprint se realizara un analisis de Desempeño (o Perfilamiento) de la aplicacion web, para esto realizaremos una misma secuencia de pasos (clicks e interacciones) sobre la aplicacion movil cargada en tres diferentes dispositivos fisicos, variando aspectos de Memoria, Gama, Capacidad de Bateria y Procesadores; esto con el fin de determinar el desempeño presentado por la aplicacion.
+
+Luego el equipo de desarrollo realizara una serie de Micro-optimizaciones, sobre las cuales se ejecutan las misma secuencia de pasos (clicks e interacciones) con los mismos 3 dispositivos moviles y para luego pasar a comparar los desempeños tanto entre dispositivos, como entre versiones (con o sin micro-optimizaciones).
+
+Al final se obtendran unas concluciones en el mismo reporte.
+
+### Resultados de Analisis de Desempeño:
+Se puede encontrar el reporte en la siguiente wiki:
+* [Perfilamiento de la Aplicacion](Perfilamiento_S2)
