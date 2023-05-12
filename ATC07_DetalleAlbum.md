@@ -19,7 +19,7 @@ Poder navegar desde inciar la aplicacion hasta la Ventana de Detalle de Álbumes
 TBA
 
 ### Resultados Obtenidos
-TBA
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/e9fdf0b0-cb94-4a1b-b6d3-ec4c1c59628b)
 
 ### Issues reportados
 N/A
