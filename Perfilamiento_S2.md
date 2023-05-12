@@ -31,11 +31,11 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 
 ### Consumo de Memoria
 
-| ID | Cosumo Maximo | Cosumo Minimo | 
-|----|---------------|---------------|
-| 1  | 42.4 MB | 40.9 MB  |
-| 2  | 41.9 MB | 40.1 MB |
-| 3  |  |  |
+| ID | Cosumo Maximo - Antes | Cosumo Minimo - Antes | Cosumo Maximo - Despues | Cosumo Minimo - Despues | 
+|----|-----------------------|-----------------------|-------------------------|-------------------------|
+| 1  | 42.4 MB | 40.9 MB  |  |  |
+| 2  | 41.9 MB | 40.1 MB |  |  |
+| 3  |  |  |  |  |
 
 #### Graficas de Consumo de Memoria:
 | ID | Grafica Antes | Grafica Despues | 
@@ -46,11 +46,11 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 
 ### Uso de CPU
 
-| ID | Uso Maximo | Uso Minimo | 
-|----|---------------|---------------|
-| 1  | 21% | 3% |
-| 2  | 15% | 1% |
-| 3  |  |  |
+| ID | Uso Maximo - Antes | Uso Minimo - Antes | Uso  Maximo - Despues | Uso Minimo - Despues | 
+|----|--------------------|--------------------|-----------------------|----------------------|
+| 1  | 21% | 3% |  |  |
+| 2  | 15% | 1% |  |  |
+| 3  |  |  |  |  |
 
 #### Graficas de Uso de CPU:
 | ID | Grafica Antes | Grafica Despues | 
@@ -61,11 +61,11 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 
 ### Consumo de Energia
 
-| ID | Cosumo Maximo | Cosumo Minimo | 
-|----|---------------|---------------|
-| 1  | Medium | Light |
-| 2  | Light  | Light |
-| 3  |  |  |
+| ID | Cosumo Maximo - Antes | Cosumo Minimo - Antes | Cosumo Maximo - Despues | Cosumo Minimo - Despues | 
+|----|-----------------------|-----------------------|-------------------------|-------------------------|
+| 1  | Medium | Light |  |  |
+| 2  | Light  | Light |  |  |
+| 3  |  |  |  |  |
 
 #### Graficas de Consumo de Energia:
 | ID | Grafica Antes | Grafica Despues | 
@@ -78,9 +78,12 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 
 | ID | Cosumo Maximo Rx | Cosumo Minimo Rx | Cosumo Maximo Tx | Cosumo Minimo Tx | 
 |----|------------------|------------------|------------------|------------------|
-| 1  | 745.1 B/s | 622.7 B/s | 754.7 B/s | 545.2 B/s |
-| 2  | 0.7 KB/s | 0.7 KB/s | 0.6 KB/s | 0.6 KB/s |
-| 3  |  |  |  |  |
+| 1 - Antes   | 745.1 B/s | 622.7 B/s | 754.7 B/s | 545.2 B/s |
+| 1 - Despues |  |  |  |  |
+| 2 - Antes  | 0.7 KB/s | 0.7 KB/s | 0.6 KB/s | 0.6 KB/s |
+| 2 - Despues |  |  |  |  |
+| 3 - Antes  |  |  |  |  |
+| 3 - Despues |  |  |  |  |
 
 #### Graficas de Uso de Red:
 | ID | Grafica Antes | Grafica Despues | 
