@@ -27,6 +27,6 @@ En esta seccion se agregan todo el catalogo de pruebas (incluidas las del Sprint
 * [ATC11 - Verificacion Automatizada al Layout Detalle de Artistas](ATC11_LayoutDetalleArtist)
 * [ATC12 - Verificacion Automatizada al Layout Detalle de Coleccionista](ATC12_LayoutDetalleCollector)
 
-## Pruebas de Reconocimiento:
+## Pruebas de Reconocimiento Sprint 2:
 * [Ripper Firebase Sprint 2](ripper_S2)
 * [Money Sprint 2](Monkey_S2)
