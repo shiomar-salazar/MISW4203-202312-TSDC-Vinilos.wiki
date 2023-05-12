@@ -20,6 +20,12 @@ En esta seccion se agregan todo el catalogo de pruebas (incluidas las del Sprint
 * [ATC04 - Verificacion Automatizada al Layout Listado de Álbumes](ATC04_LayoutListAlbum)
 * [ATC05 - Verificacion Automatizada al Layout Listado de Artistas](ATC05_LayoutListArtist)
 * [ATC06 - Verificacion Automatizada al Layout Listado de Coleccionista](ATC06_LayoutListCollector)
+* [ATC07 - Navegacion Automatizada a Detalle de Álbumes](ATC07_DetalleAlbum)
+* [ATC08 - Navegacion Automatizada a Detalle de Artistas](ATC09_DetalleArtist)
+* [ATC09 - Navegacion Automatizada a Detalle de Coleccionista](ATC09_DetalleCollector)
+* [ATC10 - Verificacion Automatizada al Layout Detalle de Álbumes](ATC10_LayoutDetalleAlbum)
+* [ATC11 - Verificacion Automatizada al Layout Detalle de Artistas](ATC11_LayoutDetalleArtist)
+* [ATC12 - Verificacion Automatizada al Layout Detalle de Coleccionista](ATC12_LayoutDetalleCollector)
 
 ## Pruebas de Reconocimiento:
 * [Ripper Firebase Sprint 2](ripper_S2)
