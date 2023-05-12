@@ -14,7 +14,7 @@ Esta navegacion sera realizada en tres dispositivos fisicos utilizando la opcion
 | ID | Dispositivo | Marca | Memoria RAM | Sistema Operativo | CPU | Bateria |
 |----|-------------|-------|-------------|-------------------|-----|---------|
 |  1 | RMX2001 | RealMe 6  | 4 GB | Android 11 | Octa-Core MediaTek Helio G90T | 4300 mAh |
-|  2 | Galaxy S21 FE | Samsung | 6GB | Android 13 | Octa-core Exynos 2100 | 4.500 mAh |
+|  2 | Galaxy S21 FE | Samsung | 6GB | Android 13 | Octa-core Exynos 2100 | 4500 mAh |
 |  3 |  |  |  |  |  |  |
 
 ## Resultados Generales
