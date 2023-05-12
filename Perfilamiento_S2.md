@@ -95,5 +95,7 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 ## Conclusiones
 Despues de Realizar las pruebas de perfilamiento podemos concluir lo siguiente:
 * Las micro-optimizaciones presentan mejores en algunos aspectos del desempeño, en nuestro caso mejoro el uso de la memoria y ligeramente el uso de energia, pero no se obtuvieron resultados concluyentes en uso CPU.
-* La gama (o costo) del celular afecta enormemente las optimizaciones y usos aun cuando la aplicaicon sea la misma (celulares de alta gama, hicieron llamados a garbage collector, cuando del de gama baja no).
-
+* La gama (o costo) del celular afecta enormemente las optimizaciones y experiencia de usuario aun cuando la aplicacion sea la misma (celulares de alta gama, hicieron llamados a garbage collector, cuando del de gama baja no).
+* Entre la misma version (con o sin micro-optimizaciones) se puede notar como la fragmentacion de los sistemas Android puede ser un factor determinanate en el comportamiento de una App.
+* Las capacidades de mejora de las micro-optimizaciones tienen una alta correlacion entre con la experiencia tecnica del equipo de desarrollo, este aspecto puede haber influido en que no se tuvieran resultados mas abruptos en este reporte.
+* Se tuvieron optimizaciones que fueron medibles en este reporte (corrutinas y uso de caching) ya que las mismas fueron integradas a la par del proceso de desarrolo, este es otro punto que pudo haber afectado la falta de resultados ams extremos.
