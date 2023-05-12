@@ -1,8 +1,8 @@
-# Pruebas de Reconocimiento - Monkey
+# Pruebas de Reconocimiento - Monkey Sprint 2
 
 ### Commando para ejecutar la prueba
 ```
-adb shell monkey -p com.example.tsdc_vinilos_equipo6 -v 100
+adb shell monkey -p com.example.tsdc_vinilos_equipo6 -v 1000
 ```
 
 ## Resultado del Monkey Test
