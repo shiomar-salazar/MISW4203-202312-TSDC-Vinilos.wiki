@@ -3,15 +3,16 @@
 Pruebas ejecutadas en Plataforma TestLab de Firebase
 
 ## Resultados Generales Robo
-![2023-05-08_21h13_04](https://user-images.githubusercontent.com/111320185/236984618-4bbb23ac-9db1-424b-a906-161f4b2334ed.png)
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/741f4d5f-40ef-4a9d-8537-a67e65da8eef)
 
 ## Grafico de Rastreo
-![2023-05-08_21h12_53](https://user-images.githubusercontent.com/111320185/236984590-241bee66-d3cc-4fe6-b8cc-205df649fb12.png)
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/3db3b527-9e70-47f0-a214-49371120ac53)
 
 ## Rendimiento General
-![image](https://user-images.githubusercontent.com/111320185/236984705-06337319-98fd-4ae4-a59a-7f2248563299.png)
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/c0930e33-0b50-469e-9871-5bdbb2f03bec)
 
 ## Graficas de Rendimiento
-![2023-05-08_21h14_16](https://user-images.githubusercontent.com/111320185/236984787-45b0f275-15f2-46c7-b450-852be45f4d10.png)
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/ec43a6e0-1d90-4cf8-998e-ac6a453000f6)
+
 
 
