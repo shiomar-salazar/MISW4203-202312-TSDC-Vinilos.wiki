@@ -1,4 +1,4 @@
-# ATC04 - Verificacion Automatizada al Layout Detalle de Álbumes
+# ATC10 - Verificacion Automatizada al Layout Detalle de Álbumes
 
 ### Proposito de la Prueba
 
