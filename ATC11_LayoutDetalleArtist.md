@@ -1,19 +1,19 @@
 # ATC11 - Verificacion Automatizada al Layout Detalle de Artistas
 
 ### Proposito de la Prueba
-
+Con esta prueba se espera poder validar que los elementos de la vista de detalle de Artistas sea la esperada.
 
 ### Pasos para la Ejecucion de la Prueba
 
 
 ### Resultados Esperados
-
+Los campos expuestos anteriormente son visibles como se espera.
 
 ### Enlace Script de Automatizacion
-
+TBA
 
 ### Resultados Obtenidos
-
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/73f46346-35e1-4a58-a1c3-d3a692401c0e)
 
 ### Issues reportados
 N/A
