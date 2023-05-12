@@ -15,7 +15,7 @@ Esta navegacion sera realizada en tres dispositivos fisicos utilizando la opcion
 |----|-------------|-------|-------------|-------------------|-----|---------|
 |  1 | RMX2001 | RealMe 6  | 4 GB | Android 11 | Octa-Core MediaTek Helio G90T | 4300 mAh |
 |  2 | Galaxy S21 FE | Samsung | 6GB | Android 13 | Octa-core Exynos 2100 | 4500 mAh |
-|  3 |  |  |  |  |  |  |
+|  3 | Galaxy S22 Ultra | Samsung  | 8GB | Android 13 | Octa-core Qualcomm SM8450 | 5000 mAh |
 
 ## Resultados Generales
 En la siguiente tabla se puede apreciar el resultado de aplicar las micro-optimizaciones que se aplicaron en este Sprint:
