@@ -21,3 +21,6 @@
 
 ## Reflexión de la estimación de la Sprint 2
 De la estimacion del Sprint 2 se pueden obtener las siguientes reflexiones:
+* Gracias a las mejoras en el manejo del trabajo, se puedo terminar mucho antes la entrega de este sprint.
+* Gracias a la implementacion de los compromisos de los sprint pasados el trabajo realmente mejoro mucho.
+* Todas las actividades se cumplieron con alto grado de satisfaccion.
