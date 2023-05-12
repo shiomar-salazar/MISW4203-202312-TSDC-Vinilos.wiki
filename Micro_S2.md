@@ -3,7 +3,7 @@
 ### Listado de Micro-optimizaciones
 1. Correciones de Lint
 2. Reemplazo de ciclos 'for' por 'forEach' en NetworkServiceAdapter
-3. 
+3. Reduccion de creacion de variables en NetworkServiceAdapter
 
 #### Correcciones de Androind Lint
 | Antes | Despues |
