@@ -16,6 +16,7 @@
 | 6      | Lunes 08-05-2023 8:00pm COT | https://youtu.be/RfZXrzfExDE | N/A |
 
 ## Gráfica de velocidad de la Sprint 2
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/061cd8ba-9ad8-4158-b9e4-27dd4826654a)
 
 
 ## Reflexión de la estimación de la Sprint 2
