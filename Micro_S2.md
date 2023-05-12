@@ -7,6 +7,9 @@ Durante el Sprint 2 se agregaron dos caracteristicas que pueden ser consideradas
 
 ### Listado de Micro-optimizaciones
 1. Correciones de Lint
+   1. Eliminacion de Recursos no utilizados.
+   1. Correccion de deeclaracion que no cambian (val -vs- var).
+   1. Optimizacion de Imports.
 2. Reemplazo de ciclos 'for' por 'forEach' en NetworkServiceAdapter
 3. Reduccion de creacion de variables en NetworkServiceAdapter
 
