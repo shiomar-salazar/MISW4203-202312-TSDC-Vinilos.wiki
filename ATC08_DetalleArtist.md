@@ -4,12 +4,19 @@
 La intencion de esta prueba es comprobar que la vista de Detalle de Artistas sea accesible desde el Menu Principal de la Aplicacion sin inconvenientes y de forma natural y fluida.
 
 ### Pasos para la Ejecucion de la Prueba
-
+1. Ejecutar la aplicacion en dispositivo fisico desde Android Studio
+1. Una vez cargada la Aplicacion hacer click en el Boton "Menu Usuario"
+1. Hacer click en el Boton "Catalogo de Artistas"
+1. Esperar a se se cargue la informacion del Listado de Artista
+1. La ventana de Listado de Artista deber ser visible.
+1. Hacer click en cualquiera de los Artistas desplegados.
+1. La ventana de Detaalle de Artista deber ser visible.
 
 ### Resultados Esperados
 Poder navegar desde inciar la aplicacion hasta la Ventana de Detalle de Artistas
 
 ### Enlace Script de Automatizacion
+TBA
 
 
 ### Resultados Obtenidos
