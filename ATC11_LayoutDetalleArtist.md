@@ -4,7 +4,14 @@
 Con esta prueba se espera poder validar que los elementos de la vista de detalle de Artistas sea la esperada.
 
 ### Pasos para la Ejecucion de la Prueba
-
+* Ejecutar la aplicacion en dispositivo fisico desde Android Studio
+* Navegar la Aplicacion hasta el Listado de Artista
+* Verificar sus elementos visuales:
+  * Espacio para la imagen del artista.
+  * Titulo del fragmento (Nombre del Artista).
+  * Campo para la Biografia del Artista.
+  * Campo para los albumes registrados del Artistas.
+  * Campo para los Premios Obtenidos por el Artistas
 
 ### Resultados Esperados
 Los campos expuestos anteriormente son visibles como se espera.
