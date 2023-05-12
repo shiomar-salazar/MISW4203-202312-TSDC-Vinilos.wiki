@@ -1,4 +1,4 @@
-# ATC04 - Verificacion Automatizada al Layout Detalle de Álbumes
+# ATC11 - Verificacion Automatizada al Layout Detalle de Artistas
 
 ### Proposito de la Prueba
 
