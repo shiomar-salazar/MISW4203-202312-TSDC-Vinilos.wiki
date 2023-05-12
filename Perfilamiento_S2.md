@@ -92,3 +92,8 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 | 2  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/a60e464a-89ea-4b8a-88ea-f888b0c019c3) | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/8304d5c9-16d4-43d4-b472-339e780dce36) |
 | 3  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/973863af-1842-4e8f-a0bc-954f0ae89f85) | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/ca85a596-d228-4488-96ca-b2d36f60fb24) |
 
+## Conclusiones
+Despues de Realizar las pruebas de perfilamiento podemos concluir lo siguiente:
+* Las micro-optimizaciones presentan mejores en algunos aspectos del desempeño, en nuestro caso mejoro el uso de la memoria y ligeramente el uso de energia, pero no se obtuvieron resultados concluyentes en uso CPU.
+* La gama (o costo) del celular afecta enormemente las optimizaciones y usos aun cuando la aplicaicon sea la misma (celulares de alta gama, hicieron llamados a garbage collector, cuando del de gama baja no).
+
