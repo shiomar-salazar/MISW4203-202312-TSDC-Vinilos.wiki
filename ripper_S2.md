@@ -1,4 +1,4 @@
-# Prueba de Reconocimiento - Ripper
+# Prueba de Reconocimiento - Ripper Sprint 2
 
 Pruebas ejecutadas en Plataforma TestLab de Firebase
 
