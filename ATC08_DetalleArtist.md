@@ -10,7 +10,7 @@ La intencion de esta prueba es comprobar que la vista de Detalle de Artistas sea
 1. Esperar a se se cargue la informacion del Listado de Artista
 1. La ventana de Listado de Artista deber ser visible.
 1. Hacer click en cualquiera de los Artistas desplegados.
-1. La ventana de Detaalle de Artista deber ser visible.
+1. La ventana de Detalle de Artista deber ser visible.
 
 ### Resultados Esperados
 Poder navegar desde inciar la aplicacion hasta la Ventana de Detalle de Artistas
