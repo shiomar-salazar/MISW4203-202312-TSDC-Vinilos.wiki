@@ -1,4 +1,6 @@
-# ATC04 - Verificacion Automatizada al Layout Detalle de Álbumes
+# ATC12 - Verificacion Automatizada al Layout Detalle de Coleccionista
+
+> Este es un placeholder, el feature esta planeado para el Sprint 3.
 
 ### Proposito de la Prueba
 
