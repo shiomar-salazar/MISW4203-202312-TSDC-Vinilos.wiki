@@ -23,7 +23,7 @@ En la siguiente tabla se puede apreciar el resultado de aplicar las micro-optimi
 | ID | Grafica General Antes | Grafica General Despues | 
 |----|-----------------------|-------------------------|
 | 1  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/181b8f6c-53f9-4064-a562-df391246b524) ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/802faf12-7c35-4bbb-bf09-6c3c98f38910) | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/503938fe-d2f0-4545-a32d-504ff91091b8) ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/78e8bb80-2cc4-4061-9207-e88f0de8b53f) |
-| 2  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/57f18693-e224-478a-a6d6-fac2d512ffdb)![2023-05-12_11h02_37](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/38ee3432-b448-4773-aa88-73a73cd0616a) |  |
+| 2  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/51ce3bce-bab0-4823-9527-87cb43d20df1) ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/c264c27b-6612-44e8-b5ee-2d8fdd13caa2) |  |
 | 3  |  |  |
 
 ## Resultados Especificos
@@ -34,14 +34,14 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 | ID | Cosumo Maximo - Antes | Cosumo Minimo - Antes | Cosumo Maximo - Despues | Cosumo Minimo - Despues | 
 |----|-----------------------|-----------------------|-------------------------|-------------------------|
 | 1  | 50.8 MB | 38.5 MB  | 46.8 MB | 37 MB |
-| 2  | 41.9 MB | 40.1 MB |  |  |
+| 2  | 58.9 MB | 52.2 MB |  |  |
 | 3  |  |  |  |  |
 
 #### Graficas de Consumo de Memoria:
 | ID | Grafica Antes | Grafica Despues | 
 |----|---------------|-----------------|
 | 1  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/31f2a2d0-28ef-4ebd-acbe-c19d10b85434) | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/0014901e-1b0f-42ec-94be-6a837daa9762) |
-| 2  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/9f12a715-fd5d-4626-a940-1b2f5df9a3c2) |  |
+| 2  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/6e2b958f-dc94-4ec2-990b-87db0c0e35bb) |  |
 | 3  |  |  |
 
 ### Uso de CPU
@@ -49,14 +49,14 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 | ID | Uso Maximo - Antes | Uso Minimo - Antes | Uso  Maximo - Despues | Uso Minimo - Despues | 
 |----|--------------------|--------------------|-----------------------|----------------------|
 | 1  | 21% | 3% | 25% | 5% |
-| 2  | 15% | 1% |  |  |
+| 2  | 8% | 1% |  |  |
 | 3  |  |  |  |  |
 
 #### Graficas de Uso de CPU:
 | ID | Grafica Antes | Grafica Despues | 
 |----|---------------|-----------------|
 | 1  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/786f58e6-89b3-4bbf-879c-387a859e1a21) | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/9f3b7f6b-0461-4295-9a3a-88a20c870760) |
-| 2  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/f4b46feb-8e3f-4d48-aa4e-e03f8a13600e) |  |
+| 2  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/da55cc83-52f4-4ca6-8c1e-c9f990883b8e) |  |
 | 3  |  |  |
 
 ### Consumo de Energia
@@ -71,7 +71,7 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 | ID | Grafica Antes | Grafica Despues | 
 |----|---------------|-----------------|
 | 1  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/d1a37fcf-d8c3-48de-888f-1c5165a91d34) | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/afb078cb-09db-45c3-9fce-6a670f5d21bf) |
-| 2  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/f7bcda91-7b49-4fac-87c7-91401a750b6c) |  |
+| 2  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/7cd57edb-dc8b-4297-b705-c7acb1a8942c) |  |
 | 3  |  |  |
 
 ### Uso de Red
@@ -80,7 +80,7 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 |----|------------------|------------------|------------------|------------------|
 | 1 - Antes   | 0.6 KB/s | 0.6 KB/s | 0.8 KB/s |  0.6 KB/s |
 | 1 - Despues | 0.7 KB/s | 0.6 KB/s | 0.7 KB/s | 0.6 KB/s |
-| 2 - Antes  | 0.7 KB/s | 0.7 KB/s | 0.6 KB/s | 0.6 KB/s |
+| 2 - Antes  | 0.7 KB/s | 0.6 KB/s | 0.7 KB/s | 0.7 KB/s |
 | 2 - Despues |  |  |  |  |
 | 3 - Antes  |  |  |  |  |
 | 3 - Despues |  |  |  |  |
@@ -89,6 +89,6 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 | ID | Grafica Antes | Grafica Despues | 
 |----|---------------|-----------------|
 | 1  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/06b1051a-66d6-4944-ba23-a9b531264d75) | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/0d458b35-a018-4654-b738-85b815b60912) |
-| 2  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/ad76901f-a39b-4f25-9895-89683e3bf76d) |  |
+| 2  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/a60e464a-89ea-4b8a-88ea-f888b0c019c3) |  |
 | 3  |  |  |
 
