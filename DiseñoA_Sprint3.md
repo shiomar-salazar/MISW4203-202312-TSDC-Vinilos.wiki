@@ -16,9 +16,8 @@ Aqui podemos ver la Arquitecutra base del sistema, el cual sera utilizado a lo l
 
 ### Navegacion del Sistema Sprint 3:
 En el siguiente diagrama se puede observar la navegacion que se implemento en el Sprint 1 en blanco y negro, siendo las ventanas nuevas representadas con color.
-![Nav_sprint3](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/6c72fe57-a690-4f8e-8adf-babc804d6869)
 
-
+![Nav_sprint3](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/1b8ebdff-119e-4f8b-b26a-dd1ee4438942)
 
 ## Arquitectura de HU06: Consultar la información detallada de coleccionista.
 
