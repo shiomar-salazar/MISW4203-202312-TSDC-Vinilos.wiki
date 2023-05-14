@@ -12,8 +12,10 @@
 ## Reuniones Semanales
 | Semana | Día y Hora                  | Evidencia | Código de acceso |
 |--------|-----------------------------|-----------|------------------|
-| 7      | Lunes 15-05-2023 8:00pm COT | | |
+| 7      | Martes 6-05-2023 8:00pm COT | | |
 | 8      | Lunes 22-05-2023 8:00pm COT | | |
+
+> Por emergencia familiar de un compañero se movio la reuinion de la semana 7 para el dia martes.
 
 ## Gráfica de velocidad de la Sprint 3
 
