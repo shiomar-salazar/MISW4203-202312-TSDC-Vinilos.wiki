@@ -3,7 +3,7 @@
 En este segundo Sprint se trabajara en las siguientes Historia de Usuario: 
 
 * HU06: Consultar la información detallada de coleccionista.
-* HU07: Crear álbum
+* HU07: Crear álbum.
 * HU09: Comentar un álbum.
 
 Por eso se ha diseñado la siguiente Arquitectura del Sistema:
@@ -14,11 +14,11 @@ Aqui podemos ver la Arquitecutra base del sistema, el cual sera utilizado a lo l
 
 ![MVVM_Android_2](https://user-images.githubusercontent.com/111320185/235562469-1f476523-b056-45d8-980e-c9b629eb16e8.png)
 
-### Navegacion del Sistema Sprint 2:
+### Navegacion del Sistema Sprint 3:
 En el siguiente diagrama se puede observar la navegacion que se implemento en el Sprint 1 en blanco y negro, siendo las ventanas nuevas representadas con color.
 
 
-## Arquitectura de HU02: Consulta la información detallada de un álbum.
+## Arquitectura de HU06: Consultar la información detallada de coleccionista.
 
 
 
@@ -35,7 +35,7 @@ En el siguiente diagrama se puede observar la navegacion que se implemento en el
 
 
 
-## Arquitectura de HU04: Consultar la información detallada de un Artista.
+## Arquitectura de HU07: Crear álbum.
 
 
 
@@ -52,7 +52,7 @@ En el siguiente diagrama se puede observar la navegacion que se implemento en el
 
 
 
-## Arquitectura de HU05: Consultar listado de coleccionistas.
+## Arquitectura de HU09: Comentar un álbum.
 
 
 
