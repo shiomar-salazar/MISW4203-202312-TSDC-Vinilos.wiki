@@ -10,4 +10,4 @@
 
 
 ### Archivo de Trabajo Miro:
-https://miro.com/app/board/uXjVMNKUknE=/
+https://miro.com/app/board/uXjVMNKUknE=/?share_link_id=543907936996
