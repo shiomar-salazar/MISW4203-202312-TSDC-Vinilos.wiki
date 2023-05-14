@@ -12,6 +12,7 @@ En esta Estrategia de Pruebas se espera lograr lo siguiente:
 1. En el aspecto Administrativo:
    - Expandir el repositorio con resultados de pruebas ejecutados que permita ayudar a nuevos miembros del equipo a integrarse.
    - Ampliar el conocimiento en el desarrollo de pruebas sobre aplicaciones Android.
+   - Ejecutar pruebas de reconocimiento que permitan conocer un poco mas sobre la aplicacion desarrollada.
 2. En el Aspecto Técnico de Pruebas:
    - Generacion de Scripts para pruebas automatizadas de Navegacion sobre la aplicacion movil.
    - Generacion de Scripts para pruebas automatizadas de verificacion de elementos de UI/UX.
@@ -21,7 +22,11 @@ En esta Estrategia de Pruebas se espera lograr lo siguiente:
    - Realizar Pruebas de Reeconocimiento sobre la Aplicacion 
 
 ## Contexto de la estrategia
+En este ultimo sprint de desarrollo se empezara a trabajar mas de forma automatizada, se dejaran de lado las pruebas manuales y en su lugar se ejecutaran pruebas de reconocimiento, estas seran de mucha utilidad para conocer el comportamiento y reaccion de la aplicacion usando un Monkey Tester con 1000 eventos aleatorios; a su vez con el Ripper se espera tener una exploracion mas sistematica de la aplicacion que nos de mas informacion de su estructura y comportamiento.
 
+En este Sprint continuamos con los trabajo de Perfilamiento, en donde mediremos las mejoras en Consumo de Memoria, Uso de CPU, Consumo de Bateria y Uso de Red de nuestra aplicacion antes y despues de aplicacion de Micro-optimizaciones, estas pruebas seran ejecutas en los mismos 3 dispositivos que el sprint pasado.
+
+Por ultimo agregaremos las pruebas de Accesibilidad, estas seran ejecutadas con la aplicacion accesibility scanner de Google, y obtendremos datos antes y despues de aplicar cambios de accesibilidad para poder tener punto de comparacion en las mejoras realizadas por el equipo de desarrollo en temas de accesibilidad. 
 
 ## Duración de las pruebas:
 Las diferentes pruebas trazadas serán ejecutadas durante un periodo de dos (2) semanas de manera consecutiva con una asignación de 2.75 horas hombre por semana. Esto da un total de 22 horas totales al sprint, esto constituye un 34% de la dedicacion del sprint.
@@ -44,8 +49,7 @@ La distribución de las actividades de pruebas y las estrategias de pruebas se m
 | Sistema | Extremo a Extremo/ Caja Negras / Negativas | Automatizada | Estas pruebas seran desarrolladas por un miembro del equipo cuya labor es aumentar el protocolo de pruebas y servir como verificador imparcial que la aplicacion funciona de Extremo a Extremo. Se esperan scripts de pruebas que sean repetibles y ejecutados en cada sprint, validando la capacidad de la aplicacion de manejar escenarios de error o de informacion faltante. |
 
 ## Distribucion de Esfuerzos:
-En esta Estrategia de Pruebas se espera lograr los objetivos propuestos, por lo que se distribuirán los
-esfuerzos de la siguiente forma:
+En esta Estrategia de Pruebas se espera lograr los objetivos propuestos, por lo que se distribuirán los esfuerzos de la siguiente forma:
 
 - Pruebas de Reconocimiento y Accesibilidad (4 horas)
    - Recursos Humanos para Diseño: 1 Ingeniero de SW.
