@@ -16,7 +16,7 @@ La intencion de esta prueba es comprobar que la vista de Detalle de Álbumes sea
 Poder navegar desde inciar la aplicacion hasta la Ventana de Detalle de Álbumes.
 
 ### Enlace Script de Automatizacion
-TBA
+https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/blob/Entrega_Sprint2/app/src/androidTest/java/com/example/tsdc_vinilos_equipo6/test/AlbumDetailTest.kt
 
 ### Resultados Obtenidos
 ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/e9fdf0b0-cb94-4a1b-b6d3-ec4c1c59628b)
