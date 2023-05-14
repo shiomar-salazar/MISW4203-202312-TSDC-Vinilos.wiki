@@ -16,7 +16,7 @@ La intencion de esta prueba es comprobar que la vista de Detalle de Artistas sea
 Poder navegar desde inciar la aplicacion hasta la Ventana de Detalle de Artistas
 
 ### Enlace Script de Automatizacion
-TBA
+https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/blob/Entrega_Sprint2/app/src/androidTest/java/com/example/tsdc_vinilos_equipo6/test/ArtistDetailTest.kt
 
 
 ### Resultados Obtenidos
