@@ -21,7 +21,7 @@ Con esta prueba se espera poder validar que los elementos de la vista de detalle
 Los campos expuestos anteriormente son visibles como se espera.
 
 ### Enlace Script de Automatizacion
-TBA
+https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/blob/Entrega_Sprint2/app/src/androidTest/java/com/example/tsdc_vinilos_equipo6/test/AlbumDetailTest.kt
 
 ### Resultados Obtenidos
 ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/c1bcf051-b3d6-4745-9ee8-fff193c0510d)
