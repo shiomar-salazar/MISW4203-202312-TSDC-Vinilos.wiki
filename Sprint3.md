@@ -13,8 +13,9 @@
 ## Reuniones Semanales
 | Semana | Día y Hora                  | Evidencia | Código de acceso |
 |--------|-----------------------------|-----------|------------------|
-| 7      | Martes 6-05-2023 8:00pm COT | | |
+| 7      | Martes 6-05-2023 8:00pm COT | https://uniandes-edu-co.zoom.us/rec/share/W6R6CcPgP7vgW6RCS6VL7UwBWG1ktCC_FcqFkhSxH0P7FkpYWgOvvWdcTcStEn4Q.P9WhrrWrx96HUqvI | uw9vcPI& |
 | 8      | Lunes 22-05-2023 8:00pm COT | | |
+
 
 > Por emergencia familiar de un compañero se movio la reuinion de la semana 7 para el dia martes.
 
