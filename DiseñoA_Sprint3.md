@@ -20,7 +20,11 @@ En el siguiente diagrama se puede observar la navegacion que se implemento en el
 ![Nav_sprint3](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/1b8ebdff-119e-4f8b-b26a-dd1ee4438942)
 
 ## Arquitectura de HU06: Consultar la información detallada de coleccionista.
-
+* Esta funcionalidad sera accedida unicamente desde el menu Uusario , ya que este tipo de usuario no cuenta con permisos para escritura y creacion, solo lectura de los detalles de un Coleccionistas.
+* La navegacion de esta funcionalidad esta dada por:
+```
+Menu Usuario-> Listado de Coleccionistas -> Detalle del Coleccionista.
+```
 
 
 ### Diagrama de Clases
@@ -37,8 +41,12 @@ En el siguiente diagrama se puede observar la navegacion que se implemento en el
 
 
 ## Arquitectura de HU07: Crear álbum.
-
-
+* Esta funcionalidad sera accedida unicamente desde el menu Coleccionista, ya que es el unico tipo de usuario con permisos para escritura y creacion.
+* Para este MVP se considerara solo el Coleccionista 1, ya que no se la creacion de LogIn o identificacion de Coleccionista esta fuera del alcance del proyecto.
+* La navegacion de esta funcionalidad esta dada por:
+```
+Menu Coleccionista -> Listado de Albumes -> Crear un nuevo Album.
+```
 
 ### Diagrama de Clases
 
@@ -54,8 +62,12 @@ En el siguiente diagrama se puede observar la navegacion que se implemento en el
 
 
 ## Arquitectura de HU09: Comentar un álbum.
-
-
+* Esta funcionalidad sera accedida unicamente desde el menu Coleccionista, ya que es el unico tipo de usuario con permisos para escritura y creacion.
+* Para este MVP se considerara solo el Coleccionista 1, ya que no se la creacion de LogIn o identificacion de Coleccionista esta fuera del alcance del proyecto.
+* La navegacion de esta funcionalidad esta dada por:
+```
+Menu Coleccionista -> Listado de Albumes -> Detalle de un Album -> Crear Comentario.
+```
 
 ### Diagrama de Clases
 
