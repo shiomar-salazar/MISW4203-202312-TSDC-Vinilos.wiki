@@ -36,7 +36,7 @@ Menu Usuario-> Listado de Coleccionistas -> Detalle del Coleccionista.
 
 
 ### Diagrama de Componentes
-
+![Componente_HU06](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/cf661f6d-d5b8-407a-8a01-7c5da777ec4d)
 
 
 
@@ -57,7 +57,7 @@ Menu Coleccionista -> Listado de Albumes -> Crear un nuevo Album.
 
 
 ### Diagrama de Componentes
-
+![Componente_HU07](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/080355d8-b9ff-4f5c-949c-a216bfd75d6a)
 
 
 
@@ -76,3 +76,4 @@ Menu Coleccionista -> Listado de Albumes -> Detalle de un Album -> Crear Comenta
 
 
 ### Diagrama de Componentes
+![Componente_HU09](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/ccb9754b-5476-4c0c-a8b9-0f93b43a1ad1)
