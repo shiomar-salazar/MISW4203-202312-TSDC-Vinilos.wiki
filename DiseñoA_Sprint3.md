@@ -19,24 +19,24 @@ En el siguiente diagrama se puede observar la navegacion que se implemento en el
 
 ![Nav_sprint3](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/1b8ebdff-119e-4f8b-b26a-dd1ee4438942)
 
+
+
+
 ## Arquitectura de HU06: Consultar la información detallada de coleccionista.
 * Esta funcionalidad sera accedida unicamente desde el menu Uusario , ya que este tipo de usuario no cuenta con permisos para escritura y creacion, solo lectura de los detalles de un Coleccionistas.
 * La navegacion de esta funcionalidad esta dada por:
 ```
 Menu Usuario-> Listado de Coleccionistas -> Detalle del Coleccionista.
 ```
-
-
 ### Diagrama de Clases
-
-
-
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/c0038a1b-6354-4ece-b841-50b57891f496)
 
 ### Diagrama de Paquetes
 ![Paquetes_HU06](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/45c60fcb-0165-48d8-9ecd-5eb75407fbad)
 
 ### Diagrama de Componentes
 ![Componente_HU06](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/cf661f6d-d5b8-407a-8a01-7c5da777ec4d)
+
 
 
 
@@ -49,15 +49,14 @@ Menu Coleccionista -> Listado de Albumes -> Crear un nuevo Album.
 ```
 
 ### Diagrama de Clases
-
-
-
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/bc48c61e-6d3e-4331-ae65-f09b36a11f57)
 
 ### Diagrama de Paquetes
 ![Paquetes_HU07](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/2ffc929f-05b7-43a9-9cad-b1d01a3bd20a)
 
 ### Diagrama de Componentes
 ![Componente_HU07](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/080355d8-b9ff-4f5c-949c-a216bfd75d6a)
+
 
 
 
@@ -70,8 +69,7 @@ Menu Coleccionista -> Listado de Albumes -> Detalle de un Album -> Crear Comenta
 ```
 
 ### Diagrama de Clases
-
-
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/f9446ce5-c6ec-4634-b935-14c36028b20a)
 
 ### Diagrama de Paquetes
 ![Paquetes_HU09](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/4cd144d2-26e1-490f-8785-71bbb4676204)
