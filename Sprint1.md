@@ -17,7 +17,7 @@
 * La reunión de la Semana 3 incluye al incio del video la retrospectiva del sprint Inception y despues la planeacion de la semana.
 
 ## Gráfica de velocidad de la Sprint 1
-![2023-05-08_10h47_28](https://user-images.githubusercontent.com/111320185/236882315-d9982358-9c28-44dd-b364-8d326a3542c9.png)
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/d1557a70-a572-4c92-a395-6d1b3e499b1a)
 
 
 ## Reflexión de la estimación de la Sprint 1
