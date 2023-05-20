@@ -42,7 +42,6 @@ Menu Usuario-> Listado de Coleccionistas -> Detalle del Coleccionista.
 
 ## Arquitectura de HU07: Crear álbum.
 * Esta funcionalidad sera accedida unicamente desde el menu Coleccionista, ya que es el unico tipo de usuario con permisos para escritura y creacion.
-* Para este MVP se considerara solo el Coleccionista 1, ya que no se la creacion de LogIn o identificacion de Coleccionista esta fuera del alcance del proyecto.
 * Para esta HU se va a reciclar la ventana de listado de Albumes implmentada para el Usuario, solo que esa ultima tendra un boton extra "+" que permitira llevar a la ventana de creacion de Album descrita en este Diseño.
 * La navegacion de esta funcionalidad esta dada por:
 ```
