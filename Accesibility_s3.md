@@ -39,9 +39,11 @@ Android Lint no reporta mejoras de accesibilidad estaticamente.
 
 ### Herramienta Accessibility Scanner
 
+> Los resultados despues de los cambios muestran algunos problemas de accesibilidad, pero son refentes al contraste entre las imagenes y el borde las tarjetas en los listados, este error esta siendo ignorado, ya que son elementos descargados desde el backend.
+
 <img src="https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/5af1354e-5aec-436e-b3a3-2a188bdb258b"  width="25%" height="25%">
 
-<img src="(https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/8f26b4e5-6ebe-4ddc-be26-8d53bdf66ae5"  width="25%" height="25%">
+<img src="https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/8f26b4e5-6ebe-4ddc-be26-8d53bdf66ae5"  width="25%" height="25%">
 
 <img src="https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/fb65cade-40d4-4613-bb3c-c7c53141a114"  width="25%" height="25%">
 
