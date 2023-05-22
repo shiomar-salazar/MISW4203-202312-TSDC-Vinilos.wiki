@@ -26,7 +26,8 @@ En esta seccion se agregan todo el catalogo de pruebas (incluidas las del Sprint
 * [ATC10 - Verificacion Automatizada al Layout Detalle de Álbumes](ATC10_LayoutDetalleAlbum)
 * [ATC11 - Verificacion Automatizada al Layout Detalle de Artistas](ATC11_LayoutDetalleArtist)
 * [ATC12 - Verificacion Automatizada al Layout Detalle de Coleccionista](ATC12_LayoutDetalleCollector)
-* [ATC13 - Creación Automatizada crear nuevo Álbum](ATC13_Creacion_Automatizada_Album)
+* [ATC13 - Creación Automatizada de nuevo Álbum](ATC13_Creacion_Automatizada_Album)
+* [ATC14 - Creación Automatizada de nuevo Comentatio](ATC14_Creacion_Automatizada_Comentario)
 
 ## Pruebas de Reconocimiento Sprint 3:
 * [Ripper Firebase Sprint 3](ripper_S3)
