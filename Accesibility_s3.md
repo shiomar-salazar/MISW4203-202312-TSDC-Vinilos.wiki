@@ -29,7 +29,7 @@ Android Lint no reporta mejoras de accesibilidad estaticamente.
 <img src="https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/8d46ba81-65eb-4824-a78a-411cf3426f83"  width="25%" height="25%">
 <img src="https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/48a88eb3-8da4-467c-a05b-65d49183b54a"  width="25%" height="25%">
 
-## Resultados del Analisis posteior a los Cambios de Accesibilidad
+## Resultados del Analisis posterior a los Cambios de Accesibilidad
 ### Analisis de Ventanas de Apps
 
 ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/10736a15-5f00-4489-a66d-0f9aacb840fd)
