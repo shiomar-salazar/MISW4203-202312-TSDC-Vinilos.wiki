@@ -1,4 +1,4 @@
-# ATC13 - Creación Atomatizada de Album
+# ATC13 - Creación Automatizada de un nuevo Album
 
 ### Proposito de la Prueba
 La intencion de esta prueba es comprobar que la vista de para la creación de un nuevo Album funciona correctamente.
