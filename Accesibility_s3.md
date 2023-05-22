@@ -1,5 +1,17 @@
 # Pruebas de Accesibilidad - Sprint 3
 
+## Cambios Realizados para Mejorar la Accesibilidad
+En esta iteracion se implementaron cambios o correcciones de elementos de accesibilidad presentes en nuestra aplicacion, en la siguiente lista se enumeran los cambios referentes a accesibilidad realizados y sus efectos en la aplicacion:
+
+1. Reducir el uso de tamaños definidos en elementos graficos de la interfaz:
+   * Con esto se permite el autoescalamiento de Android de las pantallas de mayor tamaño, usando el atributo _wrap_content_, los elementos siempre estarian condicionados por el contenidos de los mismos y no a tamaños de pixeles.
+1. Establecer valores de _android:maxWidth_, _android:minHeight_:
+   * Con esto y el punto anterior se pueden establecer interfaces de usuario que cambien segun el tamaño de la pantalla, pero manteniendo ciertos parametros y estetica visual.
+2. Correcciones de contraste de colores en la aplicacion:
+   * Con estas modificaciones se espera ayudar a la personas con limitaciones de visibilidad a poder diferenciar claramente entre textos y elementos de la interfaz teniendo buenos contrastes entre el fondo y los colores usados de al menos 4.5:1.
+4. Habilitando parametros de _android:contentDescription_:
+   * Con este parametro se provee una descripcion que puede ser utilizado por personas con limitaciones visuales para usar la aplicacion movil desarrollada con la ayuda de lectores de pantalla, proveyendo una descripcion de la funcionalidad o intencion de un elemento en la interfaz de usuario.
+
 ## Resultados del Analisis previo a los Cambios de Accesibilidad
 ### Android Lint
 Android Lint no reporta mejoras de accesibilidad estaticamente.
@@ -55,3 +67,11 @@ Android Lint no reporta mejoras de accesibilidad estaticamente.
 
 ## Listado de PR's relacionados a Accesibilidad
 * https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/pull/78
+
+## Conclusiones
+
+Despues de realizar los ejercicios de analisis de Accesibilidad y correccion de la mayoria de los problemas de accesibilidad nos pudimos percatar que muchos de los elementos corregidos no solo representan una mejoria a nivel de accesibilidad, sino tambien unas buenas practicas que hacen del desarrollo mas facil y mantenible.
+
+Nos pudimos percatar que muchos de los problemas de accesibilidad venian del desarrollo de las primera iteraciones, en donde no teniamos el mismo nivel de capacidades tecnicas que en este ultimo sprint, por lo cual se podria decir que a medida que paso el tiempo, agarramos mejores practicas de desarrollo generales (incluidas de accesibilidad) que nos permitio tener un mejor producto de software.
+
+Por ultimo podemos agregar que Android Studio proporciona muchas herramientas para este analisis de accesibilidad que nos ayudo ampliamente a realizar algunas correcciones de forma estatica (antes de ejecutar las pruebas en la aplicacion corriendo) que definitivamente formaran parte de nuestra caja de herramientas obligado ante un futuro desarrollo Android de forma profesional.
