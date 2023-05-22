@@ -18,6 +18,8 @@ Se crea el album correctamente.
 
 ### Enlace Script de Automatizacion
 
+TBA
+
 ### Resultados Obtenidos
 ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/65821560/200a7de9-a9b3-4ad2-b19d-38e1ee4760cb)
 
