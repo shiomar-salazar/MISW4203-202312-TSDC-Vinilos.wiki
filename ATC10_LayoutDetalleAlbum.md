@@ -5,7 +5,7 @@ Con esta prueba se espera poder validar que los elementos de la vista de detalle
 
 ### Pasos para la Ejecucion de la Prueba
 * Ejecutar la aplicacion en dispositivo fisico desde Android Studio
-* Navegar la Aplicacion hasta el Listado de Álbumes
+* Navegar la Aplicacion hasta el Detalle de Álbumes
 * Verificar sus elementos visuales:
 * Espacio para la imagen del artista.
    * Imagen de la Portada del Album.
