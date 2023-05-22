@@ -19,6 +19,8 @@ Android Lint no reporta mejoras de accesibilidad estaticamente.
 
 ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/0851c9a6-e1ac-4c25-afd3-cef337df0194)
 
+### Herramienta Accessibility Scanner
+
 
 ## Resultados del Analisis posteior a los Cambios de Accesibilidad
 ### Analisis de Ventanas de Apps
@@ -35,7 +37,15 @@ Android Lint no reporta mejoras de accesibilidad estaticamente.
 
 ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/57dbee53-87f8-40fb-ad2e-fec709fac61a)
 
+### Herramienta Accessibility Scanner
 
+<img src="https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/5af1354e-5aec-436e-b3a3-2a188bdb258b"  width="25%" height="25%">
+
+<img src="(https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/8f26b4e5-6ebe-4ddc-be26-8d53bdf66ae5"  width="25%" height="25%">
+
+<img src="https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/fb65cade-40d4-4613-bb3c-c7c53141a114"  width="25%" height="25%">
+
+<img src="https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/57be8ae6-ec6a-40e3-ad95-cd69245227de"  width="25%" height="25%">
 
 ## Listado de PR's relacionados a Accesibilidad
 * https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/pull/78
