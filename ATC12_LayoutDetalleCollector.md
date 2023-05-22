@@ -22,7 +22,7 @@ Los campos expuestos anteriormente son visibles como se espera.
 TBA
 
 ### Resultados Obtenidos
-TBA
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/72d65344-4abb-48a8-9a6e-d42cb20d5b9a)
 
 ### Issues reportados
 N/A
