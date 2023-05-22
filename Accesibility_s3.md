@@ -38,4 +38,4 @@ Android Lint no reporta mejoras de accesibilidad estaticamente.
 
 
 ## Listado de PR's relacionados a Accesibilidad
-* 
+* https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/pull/78
