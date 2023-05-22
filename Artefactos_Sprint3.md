@@ -33,5 +33,8 @@ En esta seccion se agregan todo el catalogo de pruebas (incluidas las del Sprint
 * [Ripper Firebase Sprint 3](ripper_S3)
 * [Money Sprint 3](Monkey_S3)
 
+## Pruebas de Desempeño Sprint 3:
+* [Perfilamiento de la Aplicacion](Perfilamiento_S3)
+
 ## Pruebas de Accesibilidad Sprint 3:
 * [Accesibility Scanner Sprint 3](Accesibility_s3)
