@@ -20,8 +20,3 @@
 > Por emergencia familiar de un compañero se movio la reuinion de la semana 7 para el dia martes.
 
 ## Gráfica de velocidad de la Sprint 3
-
-
-## Reflexión de la estimación de la Sprint 3
-De la estimacion del Sprint 3 se pueden obtener las siguientes reflexiones:
-* 
