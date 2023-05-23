@@ -10,7 +10,7 @@ Menu Principal -> Menu Usuario -> Catalogo de Albumes
 En la siguiente tabla se puede apreciar el resultado de aplicar las micro-optimizaciones que se aplicaron en este Sprint:
 | Grafica General Antes | Grafica General Despues | 
 |-----------------------|-------------------------|
-|  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/e8e56488-d495-4a7e-99f5-867c685352b0) |
+|  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/e8e56488-d495-4a7e-99f5-867c685352b0) ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/87b94d9e-5435-4b95-8d83-aad29be0931d)  |
 
 ## Resultados Especificos
 En las siguiente secciones analizaremos a mas detalle los resultados obtenidos por categoria
