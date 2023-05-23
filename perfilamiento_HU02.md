@@ -1,4 +1,4 @@
-# Perfilamiento Sprint 3: HU02 - Consulta la información detallada de un álbum
+# Perfilamiento Sprint 3: HU02 - Consulta la información detallada de un álbum.
 
 ## Ruta de Navegacion para el perfilamiento
 Para verificar el desempeño de esta Historia de Usuario se seguira la siguiente ruta de navegacion
