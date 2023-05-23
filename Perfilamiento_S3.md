@@ -47,5 +47,6 @@ Por favor referirse al reporte de accesibilidad: [Accesibility Scanner Sprint 3]
 * [Perfilamiento HU09](perfilamiento_HU09)
 
 ## PR con cambios relacionados a las micro-optimizaciones
+* https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/pull/79
 
 ## Conclusiones
