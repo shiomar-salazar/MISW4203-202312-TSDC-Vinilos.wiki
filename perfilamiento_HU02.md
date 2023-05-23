@@ -36,8 +36,8 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 |  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/dbef020a-7225-4c8a-b2d7-22364df4bf50) |
 
 ### Consumo de Energia
-| Cosumo Maximo - Antes | Cosumo Maximo - Despues |
-|-----------------------|-------------------------|
+| Consumo Maximo - Antes | Consumo Maximo - Despues | 
+|------------------------|--------------------------|
 | Light | Light |
 
 #### Graficas de Consumo de Energia:
