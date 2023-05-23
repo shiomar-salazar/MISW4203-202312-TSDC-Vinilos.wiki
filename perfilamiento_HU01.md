@@ -3,7 +3,7 @@
 ## Ruta de Navegacion para el perfilamiento
 Para verificar el desempeño de esta Historia de Usuario se seguira la siguiente ruta de navegacion
 ```
-
+Menu Principal -> Menu Usuario -> 
 ```
 
 ## Resultados Generales
