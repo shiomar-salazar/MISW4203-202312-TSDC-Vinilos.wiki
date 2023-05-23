@@ -16,8 +16,8 @@ En la siguiente tabla se puede apreciar el resultado de aplicar las micro-optimi
 En las siguiente secciones analizaremos a mas detalle los resultados obtenidos por categoria
 
 ### Consumo de Memoria
-| Cosumo Maximo - Antes | Cosumo Minimo - Antes | Cosumo Maximo - Despues | Cosumo Minimo - Despues | 
-|-----------------------|-----------------------|-------------------------|-------------------------|
+| Consumo Maximo - Antes | Consumo Minimo - Antes | Consumo Maximo - Despues | Consumo Minimo - Despues | 
+|------------------------|------------------------|--------------------------|--------------------------|
 |  |  | 64.8 MB | 45 MB |
 
 #### Graficas de Consumo de Memoria:
