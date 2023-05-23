@@ -3,14 +3,14 @@
 ## Ruta de Navegacion para el perfilamiento
 Para verificar el desempeño de esta Historia de Usuario se seguira la siguiente ruta de navegacion
 ```
-Menu Principal -> Menu Usuario -> 
+Menu Principal -> Menu Usuario -> Catologo de Albumes -> Detalle de Album
 ```
 
 ## Resultados Generales
 En la siguiente tabla se puede apreciar el resultado de aplicar las micro-optimizaciones que se aplicaron en este Sprint:
 | Grafica General Antes | Grafica General Despues | 
 |-----------------------|-------------------------|
-|  |  |
+|  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/c60f1c0e-7b81-452f-978c-22ae9e330743) ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/e4a9e7af-b88f-4537-ac78-39b619171e30) |
 
 ## Resultados Especificos
 En las siguiente secciones analizaremos a mas detalle los resultados obtenidos por categoria
@@ -18,39 +18,39 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 ### Consumo de Memoria
 | Cosumo Maximo - Antes | Cosumo Minimo - Antes | Cosumo Maximo - Despues | Cosumo Minimo - Despues | 
 |-----------------------|-----------------------|-------------------------|-------------------------|
-|  |  |  |  |
+|  |  | 66 MB | 50.4 mb |
 
 #### Graficas de Consumo de Memoria:
 | Grafica Antes | Grafica Despues | 
 |---------------|-----------------|
-|  |  |
+|  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/39859c05-552f-44d7-a711-81cdada3d739) |
 
 ### Uso de CPU
 | Uso Maximo - Antes | Uso Minimo - Antes | Uso  Maximo - Despues | Uso Minimo - Despues | 
 |--------------------|--------------------|-----------------------|----------------------|
-|  |  |  |  |
+|  |  | 18% | 1% |
 
 #### Graficas de Uso de CPU:
 | Grafica Antes | Grafica Despues | 
 |---------------|-----------------|
-|  |  |
+|  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/dbef020a-7225-4c8a-b2d7-22364df4bf50) |
 
 ### Consumo de Energia
-| Cosumo Maximo - Antes | Cosumo Minimo - Antes | Cosumo Maximo - Despues | Cosumo Minimo - Despues | 
-|-----------------------|-----------------------|-------------------------|-------------------------|
-|  |  |  |  |
+| Cosumo Maximo - Antes | Cosumo Maximo - Despues |
+|-----------------------|-------------------------|
+| Light | Light |
 
 #### Graficas de Consumo de Energia:
 | Grafica Antes | Grafica Despues | 
 |---------------|-----------------|
-|  |  |
+|  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/2cc86eb3-be85-4b42-a8b1-ead17931bd35) |
 
 ### Uso de Red
 | Cosumo Maximo Rx | Cosumo Maximo Tx |
 |------------------|------------------|
-| 0.6 KB/s | 0.8 KB/s | 
+| 0.7 KB/s | 0.8 KB/s | 
 
 #### Graficas de Uso de Red:
 | Grafica Antes | Grafica Despues | 
 |---------------|-----------------|
-|  |  |
+|  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/2e63415e-bfae-4895-8814-bd0e079dce12) |
