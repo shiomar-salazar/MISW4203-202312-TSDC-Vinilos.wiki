@@ -36,9 +36,9 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 |  |  |
 
 ### Consumo de Energia
-| Cosumo Maximo - Antes | Cosumo Minimo - Antes | Cosumo Maximo - Despues | Cosumo Minimo - Despues | 
-|-----------------------|-----------------------|-------------------------|-------------------------|
-|  |  |  |  |
+| Consumo Maximo - Antes | Consumo Maximo - Despues | 
+|------------------------|--------------------------|
+| Light | Light  |
 
 #### Graficas de Consumo de Energia:
 | Grafica Antes | Grafica Despues | 
