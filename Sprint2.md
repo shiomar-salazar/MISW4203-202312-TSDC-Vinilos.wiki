@@ -18,7 +18,7 @@
 ## Gráfica de velocidad de la Sprint 2
 ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/51c725d4-38f3-4483-ba3a-a38b32a663e5)
 
-## Reflexión de la estimación de la Sprint 2
+## Reflexión de la estimación del Sprint 2
 De la estimacion del Sprint 2 se pueden obtener las siguientes reflexiones:
 * Gracias a las mejoras en el manejo del trabajo, se puedo terminar mucho antes la entrega de este sprint.
 * Gracias a la implementacion de los compromisos de los sprint pasados el trabajo realmente mejoro mucho.
