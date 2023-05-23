@@ -34,8 +34,7 @@ Por favor referirse al reporte de accesibilidad: [Accesibility Scanner Sprint 3]
 #### Antes de la Optimizaciones
 
 #### Despues de la Optimizaciones
-![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/1e956dcb-600a-42c6-abd9-8e5b47eb40bb)
-
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/1d498191-c1d1-491a-8a0c-d99c0cf41f92)
 
 ## Reporte por HU
 * [Perfilamiento HU01](perfilamiento_HU01)
