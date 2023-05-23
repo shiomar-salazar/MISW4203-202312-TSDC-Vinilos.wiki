@@ -30,6 +30,13 @@ Para este Sprint las siguientes practicas se aplicaran a todas las historias de 
 ### Para mejoras de accesibilidad
 Por favor referirse al reporte de accesibilidad: [Accesibility Scanner Sprint 3](Accesibility_s3)
 
+### Analisis Estatico (Android Lint)
+#### Antes de la Optimizaciones
+
+#### Despues de la Optimizaciones
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/1e956dcb-600a-42c6-abd9-8e5b47eb40bb)
+
+
 ## Reporte por HU
 * [Perfilamiento HU01](perfilamiento_HU01)
 * [Perfilamiento HU02](perfilamiento_HU02)
