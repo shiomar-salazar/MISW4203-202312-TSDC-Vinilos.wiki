@@ -46,9 +46,9 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 |  |  |
 
 ### Uso de Red
-| Cosumo Maximo Rx | Cosumo Minimo Rx | Cosumo Maximo Tx | Cosumo Minimo Tx | 
-|------------------|------------------|------------------|------------------|
-|  |  |  |  |
+| Cosumo Maximo Rx | Cosumo Maximo Tx |
+|------------------|------------------|
+| 0.6 KB/s | 0.8 KB/s | 
 
 #### Graficas de Uso de Red:
 | Grafica Antes | Grafica Despues | 
