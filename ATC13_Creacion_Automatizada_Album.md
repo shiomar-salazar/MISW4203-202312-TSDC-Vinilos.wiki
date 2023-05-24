@@ -17,12 +17,10 @@ La intencion de esta prueba es comprobar que la vista de para la creación de un
 Se crea el album correctamente.
 
 ### Enlace Script de Automatizacion
-
-TBA
+https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/blob/main/app/src/androidTest/java/com/example/tsdc_vinilos_equipo6/test/AlbumCreateTest.kt
 
 ### Resultados Obtenidos
 ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/65821560/200a7de9-a9b3-4ad2-b19d-38e1ee4760cb)
-
 
 ### Issues reportados
 https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/issues/80
