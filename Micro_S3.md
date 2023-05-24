@@ -31,7 +31,7 @@ Por favor referirse al reporte de accesibilidad: [Accesibility Scanner Sprint 3]
 * https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/pull/79
 
 ## Analisis de Desempeño de la aplicacion
-https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/wiki/Perfilamiento_S3
+[Perfilamiento de la Aplicacion](Perfilamiento_S3)
 
 ## Conclusiones
 En esta iteracion se aplicaron muchas de las buenas practicas y mejoras a la aplicacion sobre el nuevo desarrollo similar a lo realizado el sprint pasado, con el analisis realizado sobre todas las Historias de Usuario podemos concluir lo siguiente:
