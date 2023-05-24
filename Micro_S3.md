@@ -1,5 +1,9 @@
 # Micro-optimizaciones del Sprint 3
 
+Este Sprint tambien se realizaron micro-optimizaciones a las nuevas Historias de Usuario implementadas y al proyecto en general, esta optimizaciones fueron comparadas para medir un poco su efecto en la aplicacion y se condenso el analisis en la siguiente wiki:
+  * [Perfilamiento de la Aplicacion](Perfilamiento_S3)
+
+
 ## Buenas practicas implementadas
 Para este Sprint las siguientes practicas se aplicaran a todas las historias de usuario:
 ### Para la Reducion de consumo de memoria
