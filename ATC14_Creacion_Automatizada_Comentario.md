@@ -24,8 +24,7 @@ Se crea el comentario correctamente.
 https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/blob/main/app/src/androidTest/java/com/example/tsdc_vinilos_equipo6/test/CommentCreateTest.kt
 
 ### Resultados Obtenidos
-TBA
-
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/88dc2a2b-7547-428a-9bdd-781d09707d64)
 
 ### Issues reportados
 https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/issues/80
