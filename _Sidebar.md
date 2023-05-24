@@ -29,6 +29,7 @@ Vinilos TSDC Equipo 6
   * [Artefactos de Pruebas](Artefactos_Sprint3)
   * [Accesibility Scanner Sprint 3](Accesibility_s3)
   * [Perfilamiento de la Aplicacion](Perfilamiento_S3)
+* [Micro-optimizaciones](Micro_S3)
 
 -------------
 ### [Recursos](Recursos)
