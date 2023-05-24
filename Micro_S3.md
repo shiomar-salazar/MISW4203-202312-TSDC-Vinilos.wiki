@@ -1,13 +1,31 @@
 # Micro-optimizaciones del Sprint 3
 
-### Listado de Micro-optimizaciones
-1. Mejoras de Accesibilidad
-   * Se puede revisar mas de este tema en el reporte especifico de Accesibilidad: [Accesibility Scanner Sprint 3](Accesibility_s3)
-2. 
+## Buenas practicas implementadas
+Para este Sprint las siguientes practicas se aplicaran a todas las historias de usuario:
+### Para la Reducion de consumo de memoria
+1. Elimininacion de Recursos no utilizados:
+   * Con esto se intenta hacer mas ligera la aplicacion, reeduciendo archivos, variables, imagenes y otros elementos que no son utilizados o llamados por el codigo, pero que son empaquetados en el APK y creados por el codigo en runtime que consumen memoria del dispositivo.
+2. Evitar la creacion de objetos en ciclos:
+   * Con esto se intenta reciclar los objetos creados para evitar que nuevos sean creados y que se consuma mas memoria durante la ejecucion de ciclos en el codigo.
+3. Optimizacion de Imports: 
+   * Con esto se intenta reducir el consumo de memoria, llamando solo a las librerias que se utilizan en el codigo, evitando cargar librerias de mas en la memoria del dispositivo en tiempo de ejecucion.
 
-#### Correcciones de Androind Lint
-| Antes | Despues |
-|-------|---------|
-|  |  | 
+### Para evitar los ANR's:
+1. Uso de corrutinas
+   * Con esto se espera evitar estados de ANR's porque la aplicacion este esperando la respuesta o este procesando dicha respuesta proveniente de las API REST del backend.
+2. Uso de Caching tanto para imagenes como para contenido de backend:
+   * Al igual que el anterior se espera poder reducir los escenarios de ANR's en donde la aplicacion este realizando peticiones al backend constantemente, y en su lugar carge informacion disponible en el cache del dispositivo.
 
-### PR en donde fueron aplicadas las micro-optimizaciones
+### Para mejoras de accesibilidad
+Por favor referirse al reporte de accesibilidad: [Accesibility Scanner Sprint 3](Accesibility_s3)
+
+
+### Analisis Estatico (Android Lint)
+#### Antes de la Optimizaciones
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/9a8b2274-2190-4c8e-b4fa-fc31977da4e4)
+
+#### Despues de la Optimizaciones
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/1d498191-c1d1-491a-8a0c-d99c0cf41f92)
+
+## PR con cambios relacionados a las micro-optimizaciones
+* https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/pull/79
