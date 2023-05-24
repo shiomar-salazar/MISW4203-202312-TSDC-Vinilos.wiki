@@ -33,6 +33,9 @@ Por favor referirse al reporte de accesibilidad: [Accesibility Scanner Sprint 3]
 ### Analisis Estatico (Android Lint)
 #### Antes de la Optimizaciones
 
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/9a8b2274-2190-4c8e-b4fa-fc31977da4e4)
+
+
 #### Despues de la Optimizaciones
 ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/1d498191-c1d1-491a-8a0c-d99c0cf41f92)
 
