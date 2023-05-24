@@ -33,7 +33,7 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 #### Graficas de Uso de CPU:
 | Grafica Antes | Grafica Despues | 
 |---------------|-----------------|
-|  | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/f46e36de-79fe-485f-96d7-66e32e0f7611) |
+| ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/0f1aba31-18f2-4d14-b403-4033fac02e84) | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/f46e36de-79fe-485f-96d7-66e32e0f7611) |
 
 ### Consumo de Energia
 | Consumo Maximo - Antes | Consumo Maximo - Despues | 
@@ -43,7 +43,7 @@ En las siguiente secciones analizaremos a mas detalle los resultados obtenidos p
 #### Graficas de Consumo de Energia:
 | Grafica Antes | Grafica Despues | 
 |---------------|-----------------|
-| ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/721ad47f-f922-4ed6-a5b2-b81da70c0c9d) | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/28d72f7a-1892-4867-8afe-04c1c75d2958) |
+| ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/2c4dc855-1e22-4652-b9ec-da28daaf33be) | ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/28d72f7a-1892-4867-8afe-04c1c75d2958) |
 
 ### Uso de Red
 | Cosumo Maximo Rx - Antes| Cosumo Maximo Tx - Antes| Cosumo Maximo Rx - Despues | Cosumo Maximo Tx - Despues |
