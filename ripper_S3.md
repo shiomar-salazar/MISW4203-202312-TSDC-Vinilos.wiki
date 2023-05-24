@@ -3,7 +3,7 @@
 Pruebas ejecutadas en Plataforma TestLab de Firebase
 
 ## Resultados Generales Robo
-> Ripper detecto un error en la exploracion, esto se dio al intentar crear un album con los campos vacios, este issue se reporta en la seccion de isues con el numero 
+> Ripper detecto un error en la exploracion, esto se dio al intentar crear un album con los campos vacios, este issue se reporta en la seccion de issues: https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/issues/80
 
 ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/1e60c38b-725e-4453-8471-edcfc064ae3d)
 
