@@ -29,4 +29,4 @@ TBA
 
 
 ### Issues reportados
-N/A
+https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/issues/80
