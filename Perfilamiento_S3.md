@@ -51,12 +51,3 @@ Por favor referirse al reporte de accesibilidad: [Accesibility Scanner Sprint 3]
 
 ## PR con cambios relacionados a las micro-optimizaciones
 * https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/pull/79
-
-## Conclusiones
-En esta iteracion se aplicaron muchas de las buenas practicas y mejoras a la aplicacion sobre el nuevo desarrollo similar a lo realizado el sprint pasado, con el analisis realizado sobre todas las Historias de Usuario podemos concluir lo siguiente:
-* En Historias de Usuario modificadas el sprint pasado, no se presentan cambios notables en el desempeño.
-* En las Historias de Usuario nuevas (implementadas desde este tercer sprint) hay cambios significativos en el uso de CPU y consumo de memoria.
-* Despues de aplicar las Micro-optimizaciones el sprint pasado, estas se vuelven parte fundamental del desarrollo, por lo cual en algunos casos las mejoras se implementaron desde el inicio, como por ejemplo la optimizacion de los imports o no crear nuevos recursos innecesarios.
-* El desempeño de la aplicacion mejoro de con las micro-optimizaciones pero la cantidad de desarrollo nuevo no fue la suficiente para notar cambios significativos como el sprint pasado (que se optimizaron las 5 historias en lugar de 3 como en este sprint).
-* Se incluyeron mejoras de accesibilidad que ayudaron a mejorar considerablemente la estetica visual y el pintado de la aplicacion durante la ejecucion.
-* Las micro-optimizaciones siguen demostrando su valor, aunque siguen muy ligadas a la experiencia y capacidades tecnicas de los ingenieros aplicandolas y ahora tambien su impacto depende de cuantas HU se micro-optimicen, tal vez considerar aplicarlas cada 5 HU en lugar de cada 3.
