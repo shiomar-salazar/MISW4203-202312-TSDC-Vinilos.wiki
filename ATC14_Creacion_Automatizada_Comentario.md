@@ -21,8 +21,7 @@ La intencion de esta prueba es comprobar que la vista de para la creación de un
 Se crea el comentario correctamente.
 
 ### Enlace Script de Automatizacion
-
-TBA
+https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/blob/main/app/src/androidTest/java/com/example/tsdc_vinilos_equipo6/test/CommentCreateTest.kt
 
 ### Resultados Obtenidos
 TBA
