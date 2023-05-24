@@ -20,3 +20,4 @@
 > Por emergencia familiar de un compañero se movio la reuinion de la semana 7 para el dia martes.
 
 ## Gráfica de velocidad de la Sprint 3
+![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/664d658c-211c-4086-9b80-6708f30c111a)
