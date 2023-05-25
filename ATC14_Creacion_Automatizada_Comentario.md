@@ -27,4 +27,4 @@ https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/blob/main/app/sr
 ![image](https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/assets/111320185/88dc2a2b-7547-428a-9bdd-781d09707d64)
 
 ### Issues reportados
-https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/issues/80
+https://github.com/shiomar-salazar/MISW4203-202312-TSDC-Vinilos/issues/80 (Resuelto)
